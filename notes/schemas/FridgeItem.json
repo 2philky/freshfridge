@@ -1,0 +1,127 @@
+{
+  "name": "FridgeItem",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Name of the food item"
+    },
+    "display_name": {
+      "type": "string",
+      "description": "User-facing product name kept separate from the generic food type"
+    },
+    "canonical_name": {
+      "type": "string",
+      "description": "Normalized product name used for dedupe and search"
+    },
+    "matched_food_name": {
+      "type": "string",
+      "description": "Generic food model used for category and shelf-life logic"
+    },
+    "quantity": {
+      "type": "number",
+      "default": 1,
+      "description": "Quantity of the item"
+    },
+    "unit": {
+      "type": "string",
+      "enum": [
+        "pieces",
+        "kg",
+        "g",
+        "L",
+        "ml",
+        "packs"
+      ],
+      "default": "pieces"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "dairy",
+        "meat",
+        "vegetables",
+        "fruits",
+        "beverages",
+        "grains",
+        "snacks",
+        "condiments",
+        "frozen",
+        "other"
+      ],
+      "default": "other"
+    },
+    "expiry_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Expiration date of the item"
+    },
+    "added_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "brand": {
+      "type": "string"
+    },
+    "barcode": {
+      "type": "string"
+    },
+    "retailer_item_id": {
+      "type": "string",
+      "description": "Store-specific item number parsed from a receipt or retailer catalog"
+    },
+    "source": {
+      "type": "string",
+      "description": "Where the product metadata came from"
+    },
+    "image_url": {
+      "type": "string"
+    },
+    "stores": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "nutrition_hint": {
+      "type": "object",
+      "properties": {
+        "primary": { "type": "string" },
+        "secondary": { "type": "string" },
+        "source": { "type": "string" }
+      }
+    },
+    "nutrition_facts": {
+      "type": "object",
+      "properties": {
+        "serving_size": { "type": "string" },
+        "calories": { "type": "number" },
+        "protein_g": { "type": "number" },
+        "carbs_g": { "type": "number" },
+        "fat_g": { "type": "number" },
+        "fiber_g": { "type": "number" },
+        "sugar_g": { "type": "number" },
+        "sodium_mg": { "type": "number" },
+        "source": { "type": "string" }
+      }
+    },
+    "receipt_line": {
+      "type": "string"
+    },
+    "receipt_query": {
+      "type": "string"
+    },
+    "receipt_amount": {
+      "type": "number"
+    },
+    "match_confidence": {
+      "type": "number"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

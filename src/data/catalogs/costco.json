@@ -1,0 +1,7658 @@
+[
+  {
+    "item_number": "245614",
+    "upc": "096619254613",
+    "name": "Kirkland Signature Rotisserie Chicken",
+    "brand": "Kirkland Signature",
+    "category": "meat",
+    "receipt_aliases": [
+      "KS ROTISSERIE CKN",
+      "KS ROTSRE CHKN"
+    ],
+    "size": "3 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "3 oz",
+      "calories": 140,
+      "protein_g": 19,
+      "carbs_g": 0,
+      "fat_g": 7,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 460
+    },
+    "shelf_life_days": 4,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "284073",
+    "upc": "096619284078",
+    "name": "Kirkland Signature Boneless Skinless Chicken Breast",
+    "brand": "Kirkland Signature",
+    "category": "meat",
+    "receipt_aliases": [
+      "KS CHKN BRST",
+      "KS BNLS CHKN BRST"
+    ],
+    "size": "6.5 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "4 oz",
+      "calories": 110,
+      "protein_g": 26,
+      "carbs_g": 0,
+      "fat_g": 1,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 75
+    },
+    "shelf_life_days": 5,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "207150",
+    "upc": "096619207152",
+    "name": "Kirkland Signature Ground Beef 88% Lean",
+    "brand": "Kirkland Signature",
+    "category": "meat",
+    "receipt_aliases": [
+      "KS GRD BEEF 88LN",
+      "KS GROUND BEEF"
+    ],
+    "size": "6 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "4 oz",
+      "calories": 230,
+      "protein_g": 22,
+      "carbs_g": 0,
+      "fat_g": 15,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 75
+    },
+    "shelf_life_days": 5,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "361024",
+    "upc": "096619361028",
+    "name": "Kirkland Signature Italian Style Meatballs",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS ITAL MEATBALL",
+      "KS ITL MTBALL"
+    ],
+    "size": "6 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "6 meatballs (85g)",
+      "calories": 210,
+      "protein_g": 14,
+      "carbs_g": 7,
+      "fat_g": 14,
+      "fiber_g": 1,
+      "sugar_g": 1,
+      "sodium_mg": 620
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "325714",
+    "upc": "096619325712",
+    "name": "Kirkland Signature Atlantic Salmon Fillets",
+    "brand": "Kirkland Signature",
+    "category": "seafood",
+    "receipt_aliases": [
+      "KS ATLNTC SALMON",
+      "KS SALMON FILLET"
+    ],
+    "size": "3 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "4 oz",
+      "calories": 210,
+      "protein_g": 23,
+      "carbs_g": 0,
+      "fat_g": 13,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 55
+    },
+    "shelf_life_days": 4,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "184847",
+    "upc": "096619184849",
+    "name": "Kirkland Signature USDA Choice Beef Ribeye Steak",
+    "brand": "Kirkland Signature",
+    "category": "meat",
+    "receipt_aliases": [
+      "KS RIBEYE STK",
+      "KS CHC RIBEYE"
+    ],
+    "size": "4 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "4 oz",
+      "calories": 290,
+      "protein_g": 20,
+      "carbs_g": 0,
+      "fat_g": 23,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 60
+    },
+    "shelf_life_days": 5,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "218730",
+    "upc": "096619218735",
+    "name": "Kirkland Signature Boneless Pork Loin",
+    "brand": "Kirkland Signature",
+    "category": "meat",
+    "receipt_aliases": [
+      "KS BNLS PRK LOIN",
+      "KS PORK LOIN"
+    ],
+    "size": "5 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "4 oz",
+      "calories": 130,
+      "protein_g": 23,
+      "carbs_g": 0,
+      "fat_g": 4,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 50
+    },
+    "shelf_life_days": 5,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "173201",
+    "upc": "096619173205",
+    "name": "Kirkland Signature Thick Sliced Bacon",
+    "brand": "Kirkland Signature",
+    "category": "meat",
+    "receipt_aliases": [
+      "KS THK BACON",
+      "KS BACON THICK"
+    ],
+    "size": "4 x 1 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2 slices (28g)",
+      "calories": 90,
+      "protein_g": 7,
+      "carbs_g": 0,
+      "fat_g": 7,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 350
+    },
+    "shelf_life_days": 14,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "509186",
+    "upc": "037100074761",
+    "name": "Oscar Mayer Beef Franks",
+    "brand": "Oscar Mayer",
+    "category": "meat",
+    "receipt_aliases": [
+      "OM BEEF FRANKS",
+      "OSCAR MAYER FRANK"
+    ],
+    "size": "3 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 frank (57g)",
+      "calories": 180,
+      "protein_g": 6,
+      "carbs_g": 2,
+      "fat_g": 16,
+      "fiber_g": 0,
+      "sugar_g": 1,
+      "sodium_mg": 480
+    },
+    "shelf_life_days": 21,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "301846",
+    "upc": "096619301842",
+    "name": "Kirkland Signature Chicken Thighs Boneless Skinless",
+    "brand": "Kirkland Signature",
+    "category": "meat",
+    "receipt_aliases": [
+      "KS CHKN THIGH",
+      "KS BNLS CHKN THG"
+    ],
+    "size": "6 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "4 oz",
+      "calories": 150,
+      "protein_g": 21,
+      "carbs_g": 0,
+      "fat_g": 7,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 80
+    },
+    "shelf_life_days": 5,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "194682",
+    "upc": "096619194688",
+    "name": "Kirkland Signature Pork Ribs Baby Back",
+    "brand": "Kirkland Signature",
+    "category": "meat",
+    "receipt_aliases": [
+      "KS BABY BK RIBS",
+      "KS PRK RIBS BB"
+    ],
+    "size": "5 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "4 oz",
+      "calories": 250,
+      "protein_g": 18,
+      "carbs_g": 0,
+      "fat_g": 20,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 65
+    },
+    "shelf_life_days": 5,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "411394",
+    "upc": "075450135473",
+    "name": "Aidells Chicken & Apple Sausage",
+    "brand": "Aidells",
+    "category": "meat",
+    "receipt_aliases": [
+      "AIDELLS CKN APPL",
+      "AIDLLS SAUSAGE"
+    ],
+    "size": "3 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 link (84g)",
+      "calories": 170,
+      "protein_g": 14,
+      "carbs_g": 6,
+      "fat_g": 10,
+      "fiber_g": 0,
+      "sugar_g": 4,
+      "sodium_mg": 590
+    },
+    "shelf_life_days": 14,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "210463",
+    "upc": "096619210463",
+    "name": "Kirkland Signature USDA Choice Beef New York Strip Steak",
+    "brand": "Kirkland Signature",
+    "category": "meat",
+    "receipt_aliases": [
+      "KS NY STRIP STK",
+      "KS CHC NY STRIP"
+    ],
+    "size": "4 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "4 oz",
+      "calories": 240,
+      "protein_g": 22,
+      "carbs_g": 0,
+      "fat_g": 17,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 55
+    },
+    "shelf_life_days": 5,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "355614",
+    "upc": "096619355617",
+    "name": "Kirkland Signature Lean Ground Turkey",
+    "brand": "Kirkland Signature",
+    "category": "meat",
+    "receipt_aliases": [
+      "KS GRD TURKEY",
+      "KS GRND TRKY"
+    ],
+    "size": "4 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "4 oz",
+      "calories": 170,
+      "protein_g": 21,
+      "carbs_g": 0,
+      "fat_g": 9,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 80
+    },
+    "shelf_life_days": 5,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "282916",
+    "upc": "096619282915",
+    "name": "Kirkland Signature Whole Chicken Wings",
+    "brand": "Kirkland Signature",
+    "category": "meat",
+    "receipt_aliases": [
+      "KS CHKN WINGS",
+      "KS WHL CKN WING"
+    ],
+    "size": "10 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "4 oz",
+      "calories": 210,
+      "protein_g": 18,
+      "carbs_g": 0,
+      "fat_g": 15,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 85
+    },
+    "shelf_life_days": 5,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "390174",
+    "upc": "096619390170",
+    "name": "Kirkland Signature Wild Caught Sockeye Salmon",
+    "brand": "Kirkland Signature",
+    "category": "seafood",
+    "receipt_aliases": [
+      "KS WLD SOCKEYE",
+      "KS SCKY SALMON"
+    ],
+    "size": "3 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "4 oz",
+      "calories": 180,
+      "protein_g": 25,
+      "carbs_g": 0,
+      "fat_g": 9,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 50
+    },
+    "shelf_life_days": 4,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "467319",
+    "upc": "096619467314",
+    "name": "Kirkland Signature Raw Tail-On Shrimp 21/25",
+    "brand": "Kirkland Signature",
+    "category": "seafood",
+    "receipt_aliases": [
+      "KS RAW SHRIMP 21",
+      "KS SHRIMP 21/25"
+    ],
+    "size": "2 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "4 oz",
+      "calories": 80,
+      "protein_g": 18,
+      "carbs_g": 0,
+      "fat_g": 0.5,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 120
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "501716",
+    "upc": "096619501717",
+    "name": "Kirkland Signature Tilapia Fillets",
+    "brand": "Kirkland Signature",
+    "category": "seafood",
+    "receipt_aliases": [
+      "KS TILAPIA FILT",
+      "KS TILAPIA"
+    ],
+    "size": "4 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "4 oz",
+      "calories": 90,
+      "protein_g": 21,
+      "carbs_g": 0,
+      "fat_g": 1,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 40
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "481072",
+    "upc": "096619481073",
+    "name": "Kirkland Signature Canned Albacore Tuna",
+    "brand": "Kirkland Signature",
+    "category": "seafood",
+    "receipt_aliases": [
+      "KS ALBACORE TUNA",
+      "KS CAN TUNA"
+    ],
+    "size": "8 x 7 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2 oz drained",
+      "calories": 60,
+      "protein_g": 14,
+      "carbs_g": 0,
+      "fat_g": 0.5,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 180
+    },
+    "shelf_life_days": 1095,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "231085",
+    "upc": "096619231089",
+    "name": "Kirkland Signature Pulled Pork",
+    "brand": "Kirkland Signature",
+    "category": "meat",
+    "receipt_aliases": [
+      "KS PULLED PORK",
+      "KS PLD PRK"
+    ],
+    "size": "3 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2 oz",
+      "calories": 90,
+      "protein_g": 12,
+      "carbs_g": 4,
+      "fat_g": 3,
+      "fiber_g": 0,
+      "sugar_g": 3,
+      "sodium_mg": 300
+    },
+    "shelf_life_days": 7,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "246017",
+    "upc": "096619246014",
+    "name": "Kirkland Signature Chicken Tenders Breaded",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS CHKN TENDRS",
+      "KS BRD CKN TNDR"
+    ],
+    "size": "5 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "3 oz (84g)",
+      "calories": 200,
+      "protein_g": 14,
+      "carbs_g": 14,
+      "fat_g": 10,
+      "fiber_g": 1,
+      "sugar_g": 1,
+      "sodium_mg": 500
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "192351",
+    "upc": "096619192356",
+    "name": "Kirkland Signature Bratwurst Sausage",
+    "brand": "Kirkland Signature",
+    "category": "meat",
+    "receipt_aliases": [
+      "KS BRATWURST",
+      "KS BRAT SAUSGE"
+    ],
+    "size": "14 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 link (85g)",
+      "calories": 270,
+      "protein_g": 12,
+      "carbs_g": 2,
+      "fat_g": 24,
+      "fiber_g": 0,
+      "sugar_g": 1,
+      "sodium_mg": 680
+    },
+    "shelf_life_days": 10,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "112385",
+    "upc": "096619112388",
+    "name": "Kirkland Signature Beef Hot Dogs",
+    "brand": "Kirkland Signature",
+    "category": "meat",
+    "receipt_aliases": [
+      "KS BEEF HOTDOGS",
+      "KS BF HOT DOG"
+    ],
+    "size": "3 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 hot dog (57g)",
+      "calories": 170,
+      "protein_g": 6,
+      "carbs_g": 2,
+      "fat_g": 15,
+      "fiber_g": 0,
+      "sugar_g": 1,
+      "sodium_mg": 470
+    },
+    "shelf_life_days": 21,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "412849",
+    "upc": "096619412846",
+    "name": "Kirkland Signature Beef Patties 1/3 lb",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS BEEF PATTY",
+      "KS BF PATTIES"
+    ],
+    "size": "18 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 patty (151g)",
+      "calories": 380,
+      "protein_g": 22,
+      "carbs_g": 0,
+      "fat_g": 32,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 110
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "267816",
+    "upc": "096619267818",
+    "name": "Kirkland Signature Organic 2% Reduced Fat Milk",
+    "brand": "Kirkland Signature",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KS ORG 2% MILK",
+      "KS 2% MILK ORG"
+    ],
+    "size": "3 x 64 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 cup (240ml)",
+      "calories": 130,
+      "protein_g": 8,
+      "carbs_g": 13,
+      "fat_g": 5,
+      "fiber_g": 0,
+      "sugar_g": 12,
+      "sodium_mg": 130
+    },
+    "shelf_life_days": 14,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "267830",
+    "upc": "096619267832",
+    "name": "Kirkland Signature Organic Whole Milk",
+    "brand": "Kirkland Signature",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KS ORG WHL MILK",
+      "KS WHOLE MILK"
+    ],
+    "size": "3 x 64 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 cup (240ml)",
+      "calories": 150,
+      "protein_g": 8,
+      "carbs_g": 12,
+      "fat_g": 8,
+      "fiber_g": 0,
+      "sugar_g": 12,
+      "sodium_mg": 125
+    },
+    "shelf_life_days": 14,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "109328",
+    "upc": "096619109326",
+    "name": "Kirkland Signature Cage Free Eggs USDA AA",
+    "brand": "Kirkland Signature",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KS CAGE FREE EGG",
+      "KS EGGS LG AA"
+    ],
+    "size": "24 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 egg (50g)",
+      "calories": 70,
+      "protein_g": 6,
+      "carbs_g": 0,
+      "fat_g": 5,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 65
+    },
+    "shelf_life_days": 30,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "109342",
+    "upc": "096619109340",
+    "name": "Kirkland Signature Organic Large Brown Eggs",
+    "brand": "Kirkland Signature",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KS ORG EGGS BRN",
+      "KS ORG EGG LG"
+    ],
+    "size": "24 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 egg (50g)",
+      "calories": 70,
+      "protein_g": 6,
+      "carbs_g": 0,
+      "fat_g": 5,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 65
+    },
+    "shelf_life_days": 30,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "183204",
+    "upc": "096619183200",
+    "name": "Kirkland Signature Unsalted Butter",
+    "brand": "Kirkland Signature",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KS UNSLTD BUTTER",
+      "KS BUTTER UNSLT"
+    ],
+    "size": "4 x 4 oz sticks",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 tbsp (14g)",
+      "calories": 100,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 11,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 60,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "504738",
+    "upc": "021000615100",
+    "name": "Philadelphia Original Cream Cheese",
+    "brand": "Philadelphia",
+    "category": "dairy",
+    "receipt_aliases": [
+      "PHILLY CRM CHEES",
+      "PHIL CREAM CHSE"
+    ],
+    "size": "2 x 16 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 oz (28g)",
+      "calories": 100,
+      "protein_g": 2,
+      "carbs_g": 1,
+      "fat_g": 9,
+      "fiber_g": 0,
+      "sugar_g": 1,
+      "sodium_mg": 90
+    },
+    "shelf_life_days": 30,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "501387",
+    "upc": "096619501389",
+    "name": "Kirkland Signature Shredded Cheddar Cheese",
+    "brand": "Kirkland Signature",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KS SHRD CHEDDAR",
+      "KS CHDR SHRED"
+    ],
+    "size": "2.5 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1/4 cup (28g)",
+      "calories": 110,
+      "protein_g": 7,
+      "carbs_g": 0,
+      "fat_g": 9,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 180
+    },
+    "shelf_life_days": 45,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "501401",
+    "upc": "096619501402",
+    "name": "Kirkland Signature Shredded Mozzarella Cheese",
+    "brand": "Kirkland Signature",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KS SHRD MOZZ",
+      "KS MOZZ SHRED"
+    ],
+    "size": "2.5 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1/4 cup (28g)",
+      "calories": 80,
+      "protein_g": 7,
+      "carbs_g": 1,
+      "fat_g": 5,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 200
+    },
+    "shelf_life_days": 45,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "582041",
+    "upc": "689544082170",
+    "name": "Fage Total 0% Greek Yogurt",
+    "brand": "Fage",
+    "category": "dairy",
+    "receipt_aliases": [
+      "FAGE GRK YOGURT",
+      "FAGE 0% YOGRT"
+    ],
+    "size": "35.3 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "3/4 cup (170g)",
+      "calories": 90,
+      "protein_g": 18,
+      "carbs_g": 5,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 5,
+      "sodium_mg": 65
+    },
+    "shelf_life_days": 21,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "415639",
+    "upc": "096619415635",
+    "name": "Kirkland Signature Greek Yogurt Variety Pack",
+    "brand": "Kirkland Signature",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KS GRK YOGURT VP",
+      "KS GREEK YGRT"
+    ],
+    "size": "20 x 5.3 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 container (150g)",
+      "calories": 100,
+      "protein_g": 15,
+      "carbs_g": 8,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 6,
+      "sodium_mg": 55
+    },
+    "shelf_life_days": 21,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "421574",
+    "upc": "041483027368",
+    "name": "Daisy Cottage Cheese 4% Milkfat",
+    "brand": "Daisy",
+    "category": "dairy",
+    "receipt_aliases": [
+      "DAISY CTTG CHEES",
+      "DAISY COTTAGE"
+    ],
+    "size": "3 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1/2 cup (113g)",
+      "calories": 110,
+      "protein_g": 13,
+      "carbs_g": 4,
+      "fat_g": 5,
+      "fiber_g": 0,
+      "sugar_g": 3,
+      "sodium_mg": 390
+    },
+    "shelf_life_days": 21,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "301572",
+    "upc": "096619301576",
+    "name": "Kirkland Signature Heavy Whipping Cream",
+    "brand": "Kirkland Signature",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KS HVY WHIP CRM",
+      "KS HEAVY CREAM"
+    ],
+    "size": "64 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 tbsp (15ml)",
+      "calories": 50,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 5,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 5
+    },
+    "shelf_life_days": 14,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "541903",
+    "upc": "096619541901",
+    "name": "Kirkland Signature Parmesan Reggiano Wedge",
+    "brand": "Kirkland Signature",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KS PARM REGGIANO",
+      "KS PARMESAN WDG"
+    ],
+    "size": "24 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 oz (28g)",
+      "calories": 110,
+      "protein_g": 10,
+      "carbs_g": 1,
+      "fat_g": 7,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 330
+    },
+    "shelf_life_days": 90,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "415021",
+    "upc": "096619415024",
+    "name": "Kirkland Signature String Cheese",
+    "brand": "Kirkland Signature",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KS STRING CHEESE",
+      "KS STRNG CHSE"
+    ],
+    "size": "48 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 stick (28g)",
+      "calories": 80,
+      "protein_g": 7,
+      "carbs_g": 1,
+      "fat_g": 5,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 200
+    },
+    "shelf_life_days": 60,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "392105",
+    "upc": "096619392105",
+    "name": "Kirkland Signature Shredded Mexican Style Blend",
+    "brand": "Kirkland Signature",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KS MEX SHRD BLND",
+      "KS MEX CHEESE"
+    ],
+    "size": "2.5 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1/4 cup (28g)",
+      "calories": 110,
+      "protein_g": 7,
+      "carbs_g": 1,
+      "fat_g": 9,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 190
+    },
+    "shelf_life_days": 45,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "639201",
+    "upc": "",
+    "name": "Organic Bananas",
+    "brand": "Del Monte",
+    "category": "fruits",
+    "receipt_aliases": [
+      "ORG BANANAS",
+      "ORG BANANA"
+    ],
+    "size": "3 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 medium (118g)",
+      "calories": 105,
+      "protein_g": 1.3,
+      "carbs_g": 27,
+      "fat_g": 0.4,
+      "fiber_g": 3.1,
+      "sugar_g": 14,
+      "sodium_mg": 1
+    },
+    "shelf_life_days": 7,
+    "storage": "produce"
+  },
+  {
+    "item_number": "728394",
+    "upc": "",
+    "name": "Organic Strawberries",
+    "brand": "Driscoll's",
+    "category": "fruits",
+    "receipt_aliases": [
+      "ORG STRWBRRY",
+      "ORG STRAWBERRY"
+    ],
+    "size": "2 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "8 medium (147g)",
+      "calories": 50,
+      "protein_g": 1,
+      "carbs_g": 11,
+      "fat_g": 0.5,
+      "fiber_g": 3,
+      "sugar_g": 7,
+      "sodium_mg": 2
+    },
+    "shelf_life_days": 5,
+    "storage": "produce"
+  },
+  {
+    "item_number": "728410",
+    "upc": "",
+    "name": "Organic Blueberries",
+    "brand": "Driscoll's",
+    "category": "fruits",
+    "receipt_aliases": [
+      "ORG BLUEBRRY",
+      "ORG BLUEBERRY"
+    ],
+    "size": "18 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 cup (148g)",
+      "calories": 84,
+      "protein_g": 1.1,
+      "carbs_g": 21,
+      "fat_g": 0.5,
+      "fiber_g": 3.6,
+      "sugar_g": 15,
+      "sodium_mg": 1
+    },
+    "shelf_life_days": 7,
+    "storage": "produce"
+  },
+  {
+    "item_number": "728437",
+    "upc": "",
+    "name": "Organic Raspberries",
+    "brand": "Driscoll's",
+    "category": "fruits",
+    "receipt_aliases": [
+      "ORG RASPBRRY",
+      "ORG RASPBERRY"
+    ],
+    "size": "12 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 cup (123g)",
+      "calories": 64,
+      "protein_g": 1.5,
+      "carbs_g": 15,
+      "fat_g": 0.8,
+      "fiber_g": 8,
+      "sugar_g": 5,
+      "sodium_mg": 1
+    },
+    "shelf_life_days": 4,
+    "storage": "produce"
+  },
+  {
+    "item_number": "812049",
+    "upc": "",
+    "name": "Hass Avocados",
+    "brand": "Kirkland Signature",
+    "category": "fruits",
+    "receipt_aliases": [
+      "HASS AVOCADO",
+      "KS AVOCADO"
+    ],
+    "size": "6 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1/3 medium (50g)",
+      "calories": 80,
+      "protein_g": 1,
+      "carbs_g": 4,
+      "fat_g": 7,
+      "fiber_g": 3,
+      "sugar_g": 0,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 5,
+    "storage": "produce"
+  },
+  {
+    "item_number": "651023",
+    "upc": "",
+    "name": "Organic Baby Spinach",
+    "brand": "Earthbound Farm",
+    "category": "vegetables",
+    "receipt_aliases": [
+      "ORG BABY SPINACH",
+      "ORG BBY SPNCH"
+    ],
+    "size": "16 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "3 cups (85g)",
+      "calories": 20,
+      "protein_g": 2,
+      "carbs_g": 3,
+      "fat_g": 0,
+      "fiber_g": 2,
+      "sugar_g": 0,
+      "sodium_mg": 65
+    },
+    "shelf_life_days": 7,
+    "storage": "produce"
+  },
+  {
+    "item_number": "651047",
+    "upc": "",
+    "name": "Organic Romaine Hearts",
+    "brand": "Kirkland Signature",
+    "category": "vegetables",
+    "receipt_aliases": [
+      "ORG ROMAINE HRT",
+      "ORG ROMAINE"
+    ],
+    "size": "6 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "6 leaves (85g)",
+      "calories": 15,
+      "protein_g": 1,
+      "carbs_g": 3,
+      "fat_g": 0,
+      "fiber_g": 2,
+      "sugar_g": 1,
+      "sodium_mg": 10
+    },
+    "shelf_life_days": 7,
+    "storage": "produce"
+  },
+  {
+    "item_number": "743812",
+    "upc": "",
+    "name": "Sweet Bell Peppers Tri-Color",
+    "brand": "Sunset",
+    "category": "vegetables",
+    "receipt_aliases": [
+      "BELL PEPPER 3PK",
+      "TRI CLR BELL PEP"
+    ],
+    "size": "6 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 medium (148g)",
+      "calories": 30,
+      "protein_g": 1,
+      "carbs_g": 7,
+      "fat_g": 0,
+      "fiber_g": 2,
+      "sugar_g": 5,
+      "sodium_mg": 4
+    },
+    "shelf_life_days": 10,
+    "storage": "produce"
+  },
+  {
+    "item_number": "856012",
+    "upc": "",
+    "name": "Roma Tomatoes on the Vine",
+    "brand": "Sunset",
+    "category": "vegetables",
+    "receipt_aliases": [
+      "ROMA TOMATO VINE",
+      "TOMATOES OTV"
+    ],
+    "size": "3 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 medium (148g)",
+      "calories": 25,
+      "protein_g": 1,
+      "carbs_g": 6,
+      "fat_g": 0,
+      "fiber_g": 2,
+      "sugar_g": 4,
+      "sodium_mg": 7
+    },
+    "shelf_life_days": 7,
+    "storage": "produce"
+  },
+  {
+    "item_number": "452016",
+    "upc": "",
+    "name": "Russet Potatoes",
+    "brand": "Kirkland Signature",
+    "category": "vegetables",
+    "receipt_aliases": [
+      "RUSSET POTATOES",
+      "RUSSET POTATO BG"
+    ],
+    "size": "10 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 medium (148g)",
+      "calories": 110,
+      "protein_g": 3,
+      "carbs_g": 26,
+      "fat_g": 0,
+      "fiber_g": 2,
+      "sugar_g": 1,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 21,
+    "storage": "produce"
+  },
+  {
+    "item_number": "452039",
+    "upc": "",
+    "name": "Yellow Onions",
+    "brand": "Kirkland Signature",
+    "category": "vegetables",
+    "receipt_aliases": [
+      "YELLOW ONIONS",
+      "YLW ONION BAG"
+    ],
+    "size": "10 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 medium (110g)",
+      "calories": 44,
+      "protein_g": 1.2,
+      "carbs_g": 10,
+      "fat_g": 0,
+      "fiber_g": 1.4,
+      "sugar_g": 5,
+      "sodium_mg": 3
+    },
+    "shelf_life_days": 30,
+    "storage": "produce"
+  },
+  {
+    "item_number": "563921",
+    "upc": "",
+    "name": "Honeycrisp Apples",
+    "brand": "Rainier Fruit",
+    "category": "fruits",
+    "receipt_aliases": [
+      "HONEYCRISP APPLE",
+      "HNYCRISP APL"
+    ],
+    "size": "4 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 medium (200g)",
+      "calories": 95,
+      "protein_g": 0.5,
+      "carbs_g": 25,
+      "fat_g": 0.3,
+      "fiber_g": 4.4,
+      "sugar_g": 19,
+      "sodium_mg": 2
+    },
+    "shelf_life_days": 14,
+    "storage": "produce"
+  },
+  {
+    "item_number": "610428",
+    "upc": "",
+    "name": "Red Seedless Grapes",
+    "brand": "Kirkland Signature",
+    "category": "fruits",
+    "receipt_aliases": [
+      "RED SDLS GRAPES",
+      "RED GRAPES"
+    ],
+    "size": "3 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "3/4 cup (126g)",
+      "calories": 90,
+      "protein_g": 0.9,
+      "carbs_g": 24,
+      "fat_g": 0.2,
+      "fiber_g": 1,
+      "sugar_g": 20,
+      "sodium_mg": 3
+    },
+    "shelf_life_days": 10,
+    "storage": "produce"
+  },
+  {
+    "item_number": "723891",
+    "upc": "",
+    "name": "Halos Mandarins",
+    "brand": "Wonderful Halos",
+    "category": "fruits",
+    "receipt_aliases": [
+      "HALOS MANDARINS",
+      "HALOS MNDARIN"
+    ],
+    "size": "5 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2 mandarins (168g)",
+      "calories": 80,
+      "protein_g": 1,
+      "carbs_g": 19,
+      "fat_g": 0.5,
+      "fiber_g": 3,
+      "sugar_g": 15,
+      "sodium_mg": 2
+    },
+    "shelf_life_days": 14,
+    "storage": "produce"
+  },
+  {
+    "item_number": "651094",
+    "upc": "",
+    "name": "Organic Spring Mix",
+    "brand": "Earthbound Farm",
+    "category": "vegetables",
+    "receipt_aliases": [
+      "ORG SPRING MIX",
+      "ORG SPRNG MX"
+    ],
+    "size": "16 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "3 cups (85g)",
+      "calories": 20,
+      "protein_g": 2,
+      "carbs_g": 3,
+      "fat_g": 0,
+      "fiber_g": 2,
+      "sugar_g": 1,
+      "sodium_mg": 40
+    },
+    "shelf_life_days": 7,
+    "storage": "produce"
+  },
+  {
+    "item_number": "743850",
+    "upc": "",
+    "name": "Sweet Mini Peppers",
+    "brand": "Sunset",
+    "category": "vegetables",
+    "receipt_aliases": [
+      "MINI PEPPERS",
+      "SWT MINI PEPPER"
+    ],
+    "size": "2 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "3 peppers (90g)",
+      "calories": 25,
+      "protein_g": 1,
+      "carbs_g": 5,
+      "fat_g": 0,
+      "fiber_g": 1,
+      "sugar_g": 4,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 10,
+    "storage": "produce"
+  },
+  {
+    "item_number": "502917",
+    "upc": "",
+    "name": "English Cucumbers",
+    "brand": "Kirkland Signature",
+    "category": "vegetables",
+    "receipt_aliases": [
+      "ENGLISH CUCUMBER",
+      "ENG CUCUMBER"
+    ],
+    "size": "3 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1/3 cucumber (99g)",
+      "calories": 15,
+      "protein_g": 0.7,
+      "carbs_g": 3,
+      "fat_g": 0,
+      "fiber_g": 0.5,
+      "sugar_g": 2,
+      "sodium_mg": 2
+    },
+    "shelf_life_days": 7,
+    "storage": "produce"
+  },
+  {
+    "item_number": "839210",
+    "upc": "",
+    "name": "Organic Broccoli Florets",
+    "brand": "Kirkland Signature",
+    "category": "vegetables",
+    "receipt_aliases": [
+      "ORG BROCCOLI FLT",
+      "ORG BROCCOLI"
+    ],
+    "size": "2 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 cup (91g)",
+      "calories": 30,
+      "protein_g": 2.5,
+      "carbs_g": 6,
+      "fat_g": 0,
+      "fiber_g": 2.4,
+      "sugar_g": 2,
+      "sodium_mg": 30
+    },
+    "shelf_life_days": 7,
+    "storage": "produce"
+  },
+  {
+    "item_number": "170401",
+    "upc": "096619170401",
+    "name": "Kirkland Signature Butter Croissants",
+    "brand": "Kirkland Signature",
+    "category": "bakery",
+    "receipt_aliases": [
+      "KS CROISSANT",
+      "KS BTR CROISSNT"
+    ],
+    "size": "12 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 croissant (67g)",
+      "calories": 240,
+      "protein_g": 5,
+      "carbs_g": 26,
+      "fat_g": 13,
+      "fiber_g": 1,
+      "sugar_g": 6,
+      "sodium_mg": 240
+    },
+    "shelf_life_days": 5,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "170425",
+    "upc": "096619170425",
+    "name": "Kirkland Signature Blueberry Muffins",
+    "brand": "Kirkland Signature",
+    "category": "bakery",
+    "receipt_aliases": [
+      "KS BLUBRY MUFFIN",
+      "KS MUFFIN BLUBR"
+    ],
+    "size": "6 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 muffin (163g)",
+      "calories": 610,
+      "protein_g": 7,
+      "carbs_g": 76,
+      "fat_g": 32,
+      "fiber_g": 1,
+      "sugar_g": 46,
+      "sodium_mg": 490
+    },
+    "shelf_life_days": 5,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "170449",
+    "upc": "096619170449",
+    "name": "Kirkland Signature Everything Bagels",
+    "brand": "Kirkland Signature",
+    "category": "bakery",
+    "receipt_aliases": [
+      "KS EVRYTHNG BAGL",
+      "KS BAGEL EVRTHG"
+    ],
+    "size": "6 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 bagel (113g)",
+      "calories": 300,
+      "protein_g": 11,
+      "carbs_g": 56,
+      "fat_g": 3,
+      "fiber_g": 2,
+      "sugar_g": 6,
+      "sodium_mg": 560
+    },
+    "shelf_life_days": 5,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "627284",
+    "upc": "073410013557",
+    "name": "Dave's Killer Bread 21 Whole Grains",
+    "brand": "Dave's Killer Bread",
+    "category": "bakery",
+    "receipt_aliases": [
+      "DKB 21 GRAIN BRD",
+      "DAVES KILLR BREA"
+    ],
+    "size": "2 x 27 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 slice (45g)",
+      "calories": 110,
+      "protein_g": 5,
+      "carbs_g": 22,
+      "fat_g": 1.5,
+      "fiber_g": 5,
+      "sugar_g": 5,
+      "sodium_mg": 170
+    },
+    "shelf_life_days": 14,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "170487",
+    "upc": "096619170487",
+    "name": "Kirkland Signature Flour Tortillas",
+    "brand": "Kirkland Signature",
+    "category": "bakery",
+    "receipt_aliases": [
+      "KS FLOUR TORTLLA",
+      "KS TORTILLA FLR"
+    ],
+    "size": "24 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 tortilla (63g)",
+      "calories": 190,
+      "protein_g": 5,
+      "carbs_g": 30,
+      "fat_g": 6,
+      "fiber_g": 1,
+      "sugar_g": 2,
+      "sodium_mg": 430
+    },
+    "shelf_life_days": 21,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "170503",
+    "upc": "096619170500",
+    "name": "Kirkland Signature Dinner Rolls",
+    "brand": "Kirkland Signature",
+    "category": "bakery",
+    "receipt_aliases": [
+      "KS DINNER ROLLS",
+      "KS DINNR ROLL"
+    ],
+    "size": "36 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 roll (43g)",
+      "calories": 120,
+      "protein_g": 4,
+      "carbs_g": 22,
+      "fat_g": 2,
+      "fiber_g": 1,
+      "sugar_g": 3,
+      "sodium_mg": 200
+    },
+    "shelf_life_days": 5,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "170527",
+    "upc": "096619170524",
+    "name": "Kirkland Signature Chocolate Chip Cookies",
+    "brand": "Kirkland Signature",
+    "category": "bakery",
+    "receipt_aliases": [
+      "KS CHOC CHP COOK",
+      "KS COOKIE CC"
+    ],
+    "size": "24 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 cookie (48g)",
+      "calories": 210,
+      "protein_g": 2,
+      "carbs_g": 28,
+      "fat_g": 10,
+      "fiber_g": 1,
+      "sugar_g": 17,
+      "sodium_mg": 180
+    },
+    "shelf_life_days": 7,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "170551",
+    "upc": "096619170548",
+    "name": "Kirkland Signature Multigrain Bread",
+    "brand": "Kirkland Signature",
+    "category": "bakery",
+    "receipt_aliases": [
+      "KS MULTGRN BREAD",
+      "KS BREAD MLTIGR"
+    ],
+    "size": "2 x 24 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 slice (43g)",
+      "calories": 100,
+      "protein_g": 4,
+      "carbs_g": 20,
+      "fat_g": 1,
+      "fiber_g": 3,
+      "sugar_g": 3,
+      "sodium_mg": 170
+    },
+    "shelf_life_days": 7,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "170575",
+    "upc": "096619170572",
+    "name": "Kirkland Signature Mini Danish Assorted",
+    "brand": "Kirkland Signature",
+    "category": "bakery",
+    "receipt_aliases": [
+      "KS MINI DANISH",
+      "KS DANISH ASST"
+    ],
+    "size": "24 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 danish (57g)",
+      "calories": 230,
+      "protein_g": 3,
+      "carbs_g": 24,
+      "fat_g": 14,
+      "fiber_g": 0,
+      "sugar_g": 12,
+      "sodium_mg": 170
+    },
+    "shelf_life_days": 5,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "681024",
+    "upc": "071421003425",
+    "name": "DiGiorno Rising Crust Pepperoni Pizza",
+    "brand": "DiGiorno",
+    "category": "frozen",
+    "receipt_aliases": [
+      "DIGIORNO PEP PZA",
+      "DIGIORNO PIZZA"
+    ],
+    "size": "3 x 27.5 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1/5 pizza (140g)",
+      "calories": 370,
+      "protein_g": 15,
+      "carbs_g": 41,
+      "fat_g": 16,
+      "fiber_g": 2,
+      "sugar_g": 7,
+      "sodium_mg": 870
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "681048",
+    "upc": "096619681042",
+    "name": "Kirkland Signature Cheese Pizza",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS CHEESE PIZZA",
+      "KS FRZ CHSE PZA"
+    ],
+    "size": "4 x 16.35 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1/3 pizza (155g)",
+      "calories": 390,
+      "protein_g": 17,
+      "carbs_g": 38,
+      "fat_g": 18,
+      "fiber_g": 2,
+      "sugar_g": 5,
+      "sodium_mg": 740
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "520819",
+    "upc": "075457002036",
+    "name": "Haagen-Dazs Vanilla Bean Ice Cream",
+    "brand": "Haagen-Dazs",
+    "category": "frozen",
+    "receipt_aliases": [
+      "HD VANILLA ICE C",
+      "HAAGNDAZ VANILLA"
+    ],
+    "size": "2 x 28 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2/3 cup (133g)",
+      "calories": 370,
+      "protein_g": 6,
+      "carbs_g": 33,
+      "fat_g": 24,
+      "fiber_g": 0,
+      "sugar_g": 28,
+      "sodium_mg": 95
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "520843",
+    "upc": "096619520847",
+    "name": "Kirkland Signature Super Premium Vanilla Ice Cream",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS VANILLA IC CR",
+      "KS ICE CREAM VAN"
+    ],
+    "size": "2 x 64 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2/3 cup (111g)",
+      "calories": 270,
+      "protein_g": 4,
+      "carbs_g": 25,
+      "fat_g": 17,
+      "fiber_g": 0,
+      "sugar_g": 21,
+      "sodium_mg": 75
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "728501",
+    "upc": "096619728508",
+    "name": "Kirkland Signature Frozen Mixed Berries",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS FRZ MXD BERRY",
+      "KS FROZEN BERRY"
+    ],
+    "size": "4 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 cup (140g)",
+      "calories": 70,
+      "protein_g": 1,
+      "carbs_g": 17,
+      "fat_g": 0,
+      "fiber_g": 4,
+      "sugar_g": 11,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "728525",
+    "upc": "096619728522",
+    "name": "Kirkland Signature Frozen Blueberries",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS FRZ BLUEBERRY",
+      "KS FROZEN BLUEB"
+    ],
+    "size": "4 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 cup (140g)",
+      "calories": 80,
+      "protein_g": 1,
+      "carbs_g": 21,
+      "fat_g": 0.5,
+      "fiber_g": 4,
+      "sugar_g": 12,
+      "sodium_mg": 1
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "728549",
+    "upc": "096619728546",
+    "name": "Kirkland Signature Frozen Organic Strawberries",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS FRZ ORG STRWB",
+      "KS FROZEN STRWBY"
+    ],
+    "size": "4 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 cup (140g)",
+      "calories": 50,
+      "protein_g": 1,
+      "carbs_g": 13,
+      "fat_g": 0,
+      "fiber_g": 3,
+      "sugar_g": 8,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "839314",
+    "upc": "096619839315",
+    "name": "Kirkland Signature Frozen Stir-Fry Vegetable Blend",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS FRZ STIRFRY V",
+      "KS FROZEN VEG BL"
+    ],
+    "size": "5.5 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "3/4 cup (85g)",
+      "calories": 25,
+      "protein_g": 1,
+      "carbs_g": 5,
+      "fat_g": 0,
+      "fiber_g": 2,
+      "sugar_g": 2,
+      "sodium_mg": 15
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "839338",
+    "upc": "096619839339",
+    "name": "Kirkland Signature Frozen Broccoli Florets",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS FRZ BROCCOLI",
+      "KS FROZEN BROCC"
+    ],
+    "size": "4 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 cup (91g)",
+      "calories": 30,
+      "protein_g": 2.5,
+      "carbs_g": 6,
+      "fat_g": 0,
+      "fiber_g": 2,
+      "sugar_g": 2,
+      "sodium_mg": 20
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "246041",
+    "upc": "096619246038",
+    "name": "Kirkland Signature Panko Chicken Nuggets",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS CHKN NUGGETS",
+      "KS PNKO CKN NUG"
+    ],
+    "size": "5 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "5 nuggets (89g)",
+      "calories": 220,
+      "protein_g": 12,
+      "carbs_g": 16,
+      "fat_g": 12,
+      "fiber_g": 1,
+      "sugar_g": 1,
+      "sodium_mg": 440
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "467343",
+    "upc": "096619467338",
+    "name": "Kirkland Signature Frozen Cooked Shrimp 31/40",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS CKD SHRIMP 31",
+      "KS FRZ SHRIMP"
+    ],
+    "size": "2 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "3 oz (84g)",
+      "calories": 60,
+      "protein_g": 14,
+      "carbs_g": 0,
+      "fat_g": 0.5,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 140
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "591728",
+    "upc": "013120001482",
+    "name": "Eggo Homestyle Waffles",
+    "brand": "Eggo",
+    "category": "frozen",
+    "receipt_aliases": [
+      "EGGO WAFFLES",
+      "EGGO HMSTYLE WFL"
+    ],
+    "size": "72 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2 waffles (70g)",
+      "calories": 180,
+      "protein_g": 4,
+      "carbs_g": 29,
+      "fat_g": 6,
+      "fiber_g": 1,
+      "sugar_g": 4,
+      "sodium_mg": 370
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "392581",
+    "upc": "096619392587",
+    "name": "Kirkland Signature Frozen Edamame Shelled",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS FRZ EDAMAME",
+      "KS EDAMAME SHELL"
+    ],
+    "size": "3 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2/3 cup (75g)",
+      "calories": 90,
+      "protein_g": 8,
+      "carbs_g": 7,
+      "fat_g": 3,
+      "fiber_g": 3,
+      "sugar_g": 1,
+      "sodium_mg": 5
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "839362",
+    "upc": "096619839360",
+    "name": "Kirkland Signature Frozen Corn",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS FRZ CORN",
+      "KS FROZEN CORN"
+    ],
+    "size": "4 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2/3 cup (90g)",
+      "calories": 80,
+      "protein_g": 2,
+      "carbs_g": 17,
+      "fat_g": 1,
+      "fiber_g": 2,
+      "sugar_g": 4,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "839386",
+    "upc": "096619839384",
+    "name": "Kirkland Signature Frozen Peas",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS FRZ PEAS",
+      "KS FROZEN PEAS"
+    ],
+    "size": "4 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2/3 cup (89g)",
+      "calories": 70,
+      "protein_g": 5,
+      "carbs_g": 12,
+      "fat_g": 0,
+      "fiber_g": 4,
+      "sugar_g": 4,
+      "sodium_mg": 5
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "592034",
+    "upc": "078742171654",
+    "name": "Bibigo Chicken and Cilantro Mini Wontons",
+    "brand": "Bibigo",
+    "category": "frozen",
+    "receipt_aliases": [
+      "BIBIGO CKN WONTN",
+      "BIBIGO MINI WONT"
+    ],
+    "size": "3 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "4 wontons (64g)",
+      "calories": 100,
+      "protein_g": 5,
+      "carbs_g": 14,
+      "fat_g": 3,
+      "fiber_g": 1,
+      "sugar_g": 1,
+      "sodium_mg": 350
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "101674",
+    "upc": "096619101673",
+    "name": "Kirkland Signature Purified Drinking Water",
+    "brand": "Kirkland Signature",
+    "category": "beverages",
+    "receipt_aliases": [
+      "KS WATER 40PK",
+      "KS PURIFIED WTR"
+    ],
+    "size": "40 x 16.9 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 bottle (500ml)",
+      "calories": 0,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 730,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "101698",
+    "upc": "096619101697",
+    "name": "Kirkland Signature Italian Sparkling Water",
+    "brand": "Kirkland Signature",
+    "category": "beverages",
+    "receipt_aliases": [
+      "KS SPARKLING WTR",
+      "KS ITAL SPRKLNG"
+    ],
+    "size": "24 x 16.9 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 bottle (500ml)",
+      "calories": 0,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "520104",
+    "upc": "048500002322",
+    "name": "Tropicana Orange Juice No Pulp",
+    "brand": "Tropicana",
+    "category": "beverages",
+    "receipt_aliases": [
+      "TROPICANA OJ NP",
+      "TROP ORNGE JUICE"
+    ],
+    "size": "2 x 89 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "8 oz (240ml)",
+      "calories": 110,
+      "protein_g": 2,
+      "carbs_g": 26,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 22,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 14,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "520128",
+    "upc": "096619520120",
+    "name": "Kirkland Signature Organic Apple Juice",
+    "brand": "Kirkland Signature",
+    "category": "beverages",
+    "receipt_aliases": [
+      "KS ORG APPLE JCE",
+      "KS APPLE JUICE"
+    ],
+    "size": "2 x 128 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "8 oz (240ml)",
+      "calories": 120,
+      "protein_g": 0,
+      "carbs_g": 29,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 28,
+      "sodium_mg": 15
+    },
+    "shelf_life_days": 21,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "610573",
+    "upc": "096619610572",
+    "name": "Kirkland Signature Colombian Supremo Whole Bean Coffee",
+    "brand": "Kirkland Signature",
+    "category": "beverages",
+    "receipt_aliases": [
+      "KS COLOMBN COFFE",
+      "KS COFFEE COLMB"
+    ],
+    "size": "3 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2 tbsp (10g)",
+      "calories": 0,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "610597",
+    "upc": "096619610596",
+    "name": "Kirkland Signature Medium Roast K-Cups",
+    "brand": "Kirkland Signature",
+    "category": "beverages",
+    "receipt_aliases": [
+      "KS MED RST KCUP",
+      "KS KCUP MED RST"
+    ],
+    "size": "120 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 K-cup",
+      "calories": 0,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "482319",
+    "upc": "041570054147",
+    "name": "Silk Vanilla Almond Milk",
+    "brand": "Silk",
+    "category": "beverages",
+    "receipt_aliases": [
+      "SILK VAN ALMND M",
+      "SILK ALMOND MILK"
+    ],
+    "size": "3 x 64 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 cup (240ml)",
+      "calories": 80,
+      "protein_g": 1,
+      "carbs_g": 14,
+      "fat_g": 2.5,
+      "fiber_g": 1,
+      "sugar_g": 12,
+      "sodium_mg": 130
+    },
+    "shelf_life_days": 10,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "812437",
+    "upc": "014800002034",
+    "name": "Vita Coco Original Coconut Water",
+    "brand": "Vita Coco",
+    "category": "beverages",
+    "receipt_aliases": [
+      "VITA COCO COCNUT",
+      "VITA COCO WATER"
+    ],
+    "size": "6 x 1L",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 cup (240ml)",
+      "calories": 45,
+      "protein_g": 0,
+      "carbs_g": 11,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 11,
+      "sodium_mg": 60
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "473901",
+    "upc": "049000070637",
+    "name": "San Pellegrino Sparkling Natural Mineral Water",
+    "brand": "San Pellegrino",
+    "category": "beverages",
+    "receipt_aliases": [
+      "SAN PELLEGR SPKL",
+      "SAN PELLEGRINO"
+    ],
+    "size": "24 x 16.9 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 bottle (500ml)",
+      "calories": 0,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 34
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "520152",
+    "upc": "096619520144",
+    "name": "Kirkland Signature Organic Lemonade",
+    "brand": "Kirkland Signature",
+    "category": "beverages",
+    "receipt_aliases": [
+      "KS ORG LEMONADE",
+      "KS LEMONADE ORG"
+    ],
+    "size": "2 x 96 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "8 oz (240ml)",
+      "calories": 100,
+      "protein_g": 0,
+      "carbs_g": 27,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 25,
+      "sodium_mg": 10
+    },
+    "shelf_life_days": 14,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "610621",
+    "upc": "096619610619",
+    "name": "Kirkland Signature Cold Brew Coffee",
+    "brand": "Kirkland Signature",
+    "category": "beverages",
+    "receipt_aliases": [
+      "KS COLD BREW COF",
+      "KS COLD BREW"
+    ],
+    "size": "11 oz x 12",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 can (325ml)",
+      "calories": 10,
+      "protein_g": 0,
+      "carbs_g": 2,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 15
+    },
+    "shelf_life_days": 180,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "520176",
+    "upc": "096619520168",
+    "name": "Kirkland Signature Green Tea Matcha Blend",
+    "brand": "Kirkland Signature",
+    "category": "beverages",
+    "receipt_aliases": [
+      "KS GREEN TEA MAT",
+      "KS MATCHA TEA"
+    ],
+    "size": "100 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 tea bag",
+      "calories": 0,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 730,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "482367",
+    "upc": "041570056144",
+    "name": "Silk Oat Milk Original",
+    "brand": "Silk",
+    "category": "beverages",
+    "receipt_aliases": [
+      "SILK OAT MILK",
+      "SILK OAT MLK ORG"
+    ],
+    "size": "3 x 64 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 cup (240ml)",
+      "calories": 120,
+      "protein_g": 3,
+      "carbs_g": 16,
+      "fat_g": 5,
+      "fiber_g": 2,
+      "sugar_g": 7,
+      "sodium_mg": 100
+    },
+    "shelf_life_days": 10,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "249965",
+    "upc": "096619312015",
+    "name": "Kirkland Signature Trail Mix",
+    "brand": "Kirkland Signature",
+    "category": "snacks",
+    "receipt_aliases": [
+      "KS TRAIL MIX",
+      "KS TRL MIX"
+    ],
+    "size": "4 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "3 tbsp (30g)",
+      "calories": 150,
+      "protein_g": 4,
+      "carbs_g": 11,
+      "fat_g": 11,
+      "fiber_g": 1,
+      "sugar_g": 7,
+      "sodium_mg": 25
+    },
+    "shelf_life_days": 180,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "312042",
+    "upc": "096619312039",
+    "name": "Kirkland Signature Extra Fancy Mixed Nuts",
+    "brand": "Kirkland Signature",
+    "category": "snacks",
+    "receipt_aliases": [
+      "KS MIXED NUTS",
+      "KS MXD NUT FNCY"
+    ],
+    "size": "2.5 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 oz (28g)",
+      "calories": 170,
+      "protein_g": 5,
+      "carbs_g": 7,
+      "fat_g": 15,
+      "fiber_g": 2,
+      "sugar_g": 1,
+      "sodium_mg": 95
+    },
+    "shelf_life_days": 270,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "395017",
+    "upc": "028400517645",
+    "name": "Lay's Kettle Cooked Sea Salt & Vinegar Chips",
+    "brand": "Lay's",
+    "category": "snacks",
+    "receipt_aliases": [
+      "LAYS KETTLE SV",
+      "LAYS KTTL S&V"
+    ],
+    "size": "22 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 oz (28g)",
+      "calories": 140,
+      "protein_g": 2,
+      "carbs_g": 16,
+      "fat_g": 8,
+      "fiber_g": 1,
+      "sugar_g": 1,
+      "sodium_mg": 210
+    },
+    "shelf_life_days": 90,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "312066",
+    "upc": "096619312060",
+    "name": "Kirkland Signature Organic Tortilla Chips",
+    "brand": "Kirkland Signature",
+    "category": "snacks",
+    "receipt_aliases": [
+      "KS ORG TRTLA CHP",
+      "KS TORTILLA CHIP"
+    ],
+    "size": "40 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 oz (28g)",
+      "calories": 140,
+      "protein_g": 2,
+      "carbs_g": 19,
+      "fat_g": 6,
+      "fiber_g": 2,
+      "sugar_g": 0,
+      "sodium_mg": 110
+    },
+    "shelf_life_days": 120,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "395041",
+    "upc": "041512016899",
+    "name": "Snyder's of Hanover Mini Pretzels",
+    "brand": "Snyder's of Hanover",
+    "category": "snacks",
+    "receipt_aliases": [
+      "SNYDERS PRETZEL",
+      "SNYDR MINI PRTZL"
+    ],
+    "size": "52 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 oz (28g)",
+      "calories": 110,
+      "protein_g": 3,
+      "carbs_g": 23,
+      "fat_g": 0,
+      "fiber_g": 1,
+      "sugar_g": 1,
+      "sodium_mg": 400
+    },
+    "shelf_life_days": 180,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "891047",
+    "upc": "190396810046",
+    "name": "Kirkland Signature Protein Bars Chocolate Brownie",
+    "brand": "Kirkland Signature",
+    "category": "snacks",
+    "receipt_aliases": [
+      "KS PROTEIN BAR",
+      "KS PRTN BAR CHOC"
+    ],
+    "size": "20 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 bar (60g)",
+      "calories": 190,
+      "protein_g": 21,
+      "carbs_g": 23,
+      "fat_g": 7,
+      "fiber_g": 15,
+      "sugar_g": 1,
+      "sodium_mg": 230
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "395089",
+    "upc": "602652171581",
+    "name": "Nature Valley Crunchy Granola Bars Variety Pack",
+    "brand": "Nature Valley",
+    "category": "snacks",
+    "receipt_aliases": [
+      "NAT VLY GRANOLA",
+      "NATURE VLY BAR"
+    ],
+    "size": "49 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2 bars (42g)",
+      "calories": 190,
+      "protein_g": 4,
+      "carbs_g": 29,
+      "fat_g": 7,
+      "fiber_g": 2,
+      "sugar_g": 12,
+      "sodium_mg": 180
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "312114",
+    "upc": "096619312114",
+    "name": "Kirkland Signature Dried Mangoes",
+    "brand": "Kirkland Signature",
+    "category": "snacks",
+    "receipt_aliases": [
+      "KS DRIED MANGO",
+      "KS DRD MANGOES"
+    ],
+    "size": "2.5 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "7 pieces (40g)",
+      "calories": 120,
+      "protein_g": 1,
+      "carbs_g": 31,
+      "fat_g": 0,
+      "fiber_g": 1,
+      "sugar_g": 28,
+      "sodium_mg": 40
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "395113",
+    "upc": "027000529348",
+    "name": "SkinnyPop Original Popcorn",
+    "brand": "SkinnyPop",
+    "category": "snacks",
+    "receipt_aliases": [
+      "SKINNYPOP ORIGNL",
+      "SKINNY POP ORIG"
+    ],
+    "size": "14 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "3.75 cups (28g)",
+      "calories": 150,
+      "protein_g": 2,
+      "carbs_g": 15,
+      "fat_g": 10,
+      "fiber_g": 3,
+      "sugar_g": 0,
+      "sodium_mg": 75
+    },
+    "shelf_life_days": 180,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "395137",
+    "upc": "014100044093",
+    "name": "Pepperidge Farm Goldfish Crackers",
+    "brand": "Pepperidge Farm",
+    "category": "snacks",
+    "receipt_aliases": [
+      "PF GOLDFISH CRAC",
+      "GOLDFISH CRACKER"
+    ],
+    "size": "30 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "55 pieces (30g)",
+      "calories": 140,
+      "protein_g": 4,
+      "carbs_g": 20,
+      "fat_g": 5,
+      "fiber_g": 1,
+      "sugar_g": 1,
+      "sodium_mg": 250
+    },
+    "shelf_life_days": 270,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "563290",
+    "upc": "081782028509",
+    "name": "Sabra Classic Hummus",
+    "brand": "Sabra",
+    "category": "snacks",
+    "receipt_aliases": [
+      "SABRA HUMMUS CLS",
+      "SABRA CLASSIC HM"
+    ],
+    "size": "2 x 17 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2 tbsp (28g)",
+      "calories": 70,
+      "protein_g": 2,
+      "carbs_g": 4,
+      "fat_g": 5,
+      "fiber_g": 1,
+      "sugar_g": 0,
+      "sodium_mg": 130
+    },
+    "shelf_life_days": 21,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "312138",
+    "upc": "096619312138",
+    "name": "Kirkland Signature Roasted Cashews",
+    "brand": "Kirkland Signature",
+    "category": "snacks",
+    "receipt_aliases": [
+      "KS ROAST CASHEWS",
+      "KS CASHEW ROASTD"
+    ],
+    "size": "2.5 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 oz (28g)",
+      "calories": 160,
+      "protein_g": 5,
+      "carbs_g": 8,
+      "fat_g": 13,
+      "fiber_g": 1,
+      "sugar_g": 2,
+      "sodium_mg": 95
+    },
+    "shelf_life_days": 270,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "312162",
+    "upc": "096619312169",
+    "name": "Kirkland Signature Organic Fruit Snacks",
+    "brand": "Kirkland Signature",
+    "category": "snacks",
+    "receipt_aliases": [
+      "KS ORG FRT SNACK",
+      "KS FRUIT SNACK"
+    ],
+    "size": "80 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 pouch (25g)",
+      "calories": 80,
+      "protein_g": 0,
+      "carbs_g": 21,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 15,
+      "sodium_mg": 10
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "312186",
+    "upc": "096619312183",
+    "name": "Kirkland Signature Almonds Whole",
+    "brand": "Kirkland Signature",
+    "category": "snacks",
+    "receipt_aliases": [
+      "KS WHOLE ALMONDS",
+      "KS ALMONDS WHL"
+    ],
+    "size": "3 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 oz (28g)",
+      "calories": 170,
+      "protein_g": 6,
+      "carbs_g": 6,
+      "fat_g": 15,
+      "fiber_g": 3,
+      "sugar_g": 1,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430012",
+    "upc": "096619430010",
+    "name": "Kirkland Signature Jasmine Rice",
+    "brand": "Kirkland Signature",
+    "category": "grains",
+    "receipt_aliases": [
+      "KS JASMINE RICE",
+      "KS JASMNE RICE"
+    ],
+    "size": "25 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1/4 cup dry (45g)",
+      "calories": 160,
+      "protein_g": 3,
+      "carbs_g": 36,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 730,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430036",
+    "upc": "096619430034",
+    "name": "Kirkland Signature Basmati Rice",
+    "brand": "Kirkland Signature",
+    "category": "grains",
+    "receipt_aliases": [
+      "KS BASMATI RICE",
+      "KS BASMTI RICE"
+    ],
+    "size": "25 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1/4 cup dry (45g)",
+      "calories": 150,
+      "protein_g": 3,
+      "carbs_g": 35,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 730,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430060",
+    "upc": "076808000450",
+    "name": "Barilla Penne Rigate Pasta",
+    "brand": "Barilla",
+    "category": "grains",
+    "receipt_aliases": [
+      "BARILLA PENNE",
+      "BARILLA PASTA PN"
+    ],
+    "size": "6 x 16 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2 oz dry (56g)",
+      "calories": 200,
+      "protein_g": 7,
+      "carbs_g": 42,
+      "fat_g": 1,
+      "fiber_g": 2,
+      "sugar_g": 2,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 730,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430084",
+    "upc": "096619430058",
+    "name": "Kirkland Signature Organic Extra Virgin Olive Oil",
+    "brand": "Kirkland Signature",
+    "category": "condiments",
+    "receipt_aliases": [
+      "KS ORG EVOO",
+      "KS OLIVE OIL ORG"
+    ],
+    "size": "2L",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 tbsp (15ml)",
+      "calories": 120,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 14,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 730,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "753012",
+    "upc": "051500255186",
+    "name": "Jif Creamy Peanut Butter",
+    "brand": "Jif",
+    "category": "condiments",
+    "receipt_aliases": [
+      "JIF CREAMY PB",
+      "JIF PNUT BUTTER"
+    ],
+    "size": "2 x 48 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2 tbsp (33g)",
+      "calories": 190,
+      "protein_g": 7,
+      "carbs_g": 8,
+      "fat_g": 16,
+      "fiber_g": 2,
+      "sugar_g": 3,
+      "sodium_mg": 140
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430132",
+    "upc": "021000052592",
+    "name": "Rao's Homemade Marinara Sauce",
+    "brand": "Rao's Homemade",
+    "category": "condiments",
+    "receipt_aliases": [
+      "RAOS MARINARA",
+      "RAOS HMMD MARNRA"
+    ],
+    "size": "2 x 28 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1/2 cup (125g)",
+      "calories": 80,
+      "protein_g": 1,
+      "carbs_g": 7,
+      "fat_g": 5,
+      "fiber_g": 1,
+      "sugar_g": 5,
+      "sodium_mg": 410
+    },
+    "shelf_life_days": 730,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430156",
+    "upc": "096619430157",
+    "name": "Kirkland Signature Organic Raw Honey",
+    "brand": "Kirkland Signature",
+    "category": "condiments",
+    "receipt_aliases": [
+      "KS ORG RAW HONEY",
+      "KS HONEY RAW ORG"
+    ],
+    "size": "24 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 tbsp (21g)",
+      "calories": 60,
+      "protein_g": 0,
+      "carbs_g": 17,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 17,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 1095,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430180",
+    "upc": "096619430171",
+    "name": "Kirkland Signature Organic Maple Syrup",
+    "brand": "Kirkland Signature",
+    "category": "condiments",
+    "receipt_aliases": [
+      "KS ORG MAPLE SYR",
+      "KS MAPLE SYRUP"
+    ],
+    "size": "33.8 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1/4 cup (60ml)",
+      "calories": 210,
+      "protein_g": 0,
+      "carbs_g": 53,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 50,
+      "sodium_mg": 5
+    },
+    "shelf_life_days": 730,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430204",
+    "upc": "096619430195",
+    "name": "Kirkland Signature Organic Quinoa",
+    "brand": "Kirkland Signature",
+    "category": "grains",
+    "receipt_aliases": [
+      "KS ORG QUINOA",
+      "KS QUINOA ORG"
+    ],
+    "size": "4.5 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1/4 cup dry (42g)",
+      "calories": 160,
+      "protein_g": 6,
+      "carbs_g": 27,
+      "fat_g": 2.5,
+      "fiber_g": 3,
+      "sugar_g": 1,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 730,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430228",
+    "upc": "030000311578",
+    "name": "Quaker Old Fashioned Oats",
+    "brand": "Quaker",
+    "category": "grains",
+    "receipt_aliases": [
+      "QUAKER OATS OF",
+      "QUAKR OLD FSHND"
+    ],
+    "size": "10 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1/2 cup dry (40g)",
+      "calories": 150,
+      "protein_g": 5,
+      "carbs_g": 27,
+      "fat_g": 3,
+      "fiber_g": 4,
+      "sugar_g": 1,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430252",
+    "upc": "096619430218",
+    "name": "Kirkland Signature Organic Coconut Oil",
+    "brand": "Kirkland Signature",
+    "category": "condiments",
+    "receipt_aliases": [
+      "KS ORG COCONUT O",
+      "KS COCONUT OIL"
+    ],
+    "size": "84 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 tbsp (14g)",
+      "calories": 120,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 14,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 730,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430276",
+    "upc": "041303010983",
+    "name": "Hidden Valley Ranch Dressing",
+    "brand": "Hidden Valley",
+    "category": "condiments",
+    "receipt_aliases": [
+      "HID VLY RANCH DR",
+      "HIDDEN VLY RANCH"
+    ],
+    "size": "2 x 40 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2 tbsp (30g)",
+      "calories": 130,
+      "protein_g": 0,
+      "carbs_g": 2,
+      "fat_g": 13,
+      "fiber_g": 0,
+      "sugar_g": 1,
+      "sodium_mg": 260
+    },
+    "shelf_life_days": 180,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "430300",
+    "upc": "013000006408",
+    "name": "Heinz Tomato Ketchup",
+    "brand": "Heinz",
+    "category": "condiments",
+    "receipt_aliases": [
+      "HEINZ KETCHUP",
+      "HEINZ TMTO KTCHP"
+    ],
+    "size": "2 x 44 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 tbsp (17g)",
+      "calories": 20,
+      "protein_g": 0,
+      "carbs_g": 5,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 4,
+      "sodium_mg": 160
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430324",
+    "upc": "096619430232",
+    "name": "Kirkland Signature Soy Sauce",
+    "brand": "Kirkland Signature",
+    "category": "condiments",
+    "receipt_aliases": [
+      "KS SOY SAUCE",
+      "KS SOY SCE"
+    ],
+    "size": "64 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 tbsp (15ml)",
+      "calories": 10,
+      "protein_g": 1,
+      "carbs_g": 1,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 920
+    },
+    "shelf_life_days": 730,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430348",
+    "upc": "053800029023",
+    "name": "French's Yellow Mustard",
+    "brand": "French's",
+    "category": "condiments",
+    "receipt_aliases": [
+      "FRENCHS MUSTARD",
+      "FRNCHS YLW MSTRD"
+    ],
+    "size": "2 x 30 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 tsp (5g)",
+      "calories": 0,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 55
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430372",
+    "upc": "096619430256",
+    "name": "Kirkland Signature Everything Bagel Seasoning",
+    "brand": "Kirkland Signature",
+    "category": "condiments",
+    "receipt_aliases": [
+      "KS EVRYTHNG SESN",
+      "KS BAGEL SEASONN"
+    ],
+    "size": "13 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1/4 tsp (1.5g)",
+      "calories": 0,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 140
+    },
+    "shelf_life_days": 730,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430396",
+    "upc": "073639002409",
+    "name": "Nutella Hazelnut Spread",
+    "brand": "Nutella",
+    "category": "condiments",
+    "receipt_aliases": [
+      "NUTELLA HAZLNUT",
+      "NUTELLA SPREAD"
+    ],
+    "size": "33.5 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2 tbsp (37g)",
+      "calories": 200,
+      "protein_g": 2,
+      "carbs_g": 23,
+      "fat_g": 11,
+      "fiber_g": 1,
+      "sugar_g": 21,
+      "sodium_mg": 15
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430420",
+    "upc": "076808533460",
+    "name": "Barilla Spaghetti Pasta",
+    "brand": "Barilla",
+    "category": "grains",
+    "receipt_aliases": [
+      "BARILLA SPGHETTI",
+      "BARILLA PASTA SP"
+    ],
+    "size": "6 x 16 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2 oz dry (56g)",
+      "calories": 200,
+      "protein_g": 7,
+      "carbs_g": 42,
+      "fat_g": 1,
+      "fiber_g": 2,
+      "sugar_g": 2,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 730,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430444",
+    "upc": "096619430270",
+    "name": "Kirkland Signature Organic Brown Rice",
+    "brand": "Kirkland Signature",
+    "category": "grains",
+    "receipt_aliases": [
+      "KS ORG BROWN RCE",
+      "KS BROWN RICE OR"
+    ],
+    "size": "12 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1/4 cup dry (45g)",
+      "calories": 160,
+      "protein_g": 3,
+      "carbs_g": 34,
+      "fat_g": 1.5,
+      "fiber_g": 2,
+      "sugar_g": 0,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430468",
+    "upc": "041498191641",
+    "name": "General Mills Cheerios",
+    "brand": "General Mills",
+    "category": "grains",
+    "receipt_aliases": [
+      "GM CHEERIOS",
+      "CHEERIOS CEREAL"
+    ],
+    "size": "2 x 20.35 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1.5 cups (39g)",
+      "calories": 140,
+      "protein_g": 5,
+      "carbs_g": 29,
+      "fat_g": 2.5,
+      "fiber_g": 4,
+      "sugar_g": 2,
+      "sodium_mg": 210
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430492",
+    "upc": "096619430294",
+    "name": "Kirkland Signature Organic Almond Butter",
+    "brand": "Kirkland Signature",
+    "category": "condiments",
+    "receipt_aliases": [
+      "KS ORG ALMND BTR",
+      "KS ALMOND BUTTER"
+    ],
+    "size": "27 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2 tbsp (32g)",
+      "calories": 190,
+      "protein_g": 7,
+      "carbs_g": 7,
+      "fat_g": 16,
+      "fiber_g": 3,
+      "sugar_g": 2,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430516",
+    "upc": "096619430317",
+    "name": "Kirkland Signature Organic Chicken Broth",
+    "brand": "Kirkland Signature",
+    "category": "other",
+    "receipt_aliases": [
+      "KS ORG CHKN BRTH",
+      "KS CHICKEN BROTH"
+    ],
+    "size": "6 x 32 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 cup (240ml)",
+      "calories": 15,
+      "protein_g": 1,
+      "carbs_g": 1,
+      "fat_g": 0.5,
+      "fiber_g": 0,
+      "sugar_g": 1,
+      "sodium_mg": 860
+    },
+    "shelf_life_days": 730,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430540",
+    "upc": "054467024506",
+    "name": "S&W Organic Black Beans",
+    "brand": "S&W",
+    "category": "other",
+    "receipt_aliases": [
+      "S&W ORG BLK BEAN",
+      "S&W BLACK BEANS"
+    ],
+    "size": "8 x 15 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1/2 cup (130g)",
+      "calories": 100,
+      "protein_g": 7,
+      "carbs_g": 18,
+      "fat_g": 0,
+      "fiber_g": 6,
+      "sugar_g": 0,
+      "sodium_mg": 140
+    },
+    "shelf_life_days": 1095,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430564",
+    "upc": "096619430331",
+    "name": "Kirkland Signature Granola",
+    "brand": "Kirkland Signature",
+    "category": "grains",
+    "receipt_aliases": [
+      "KS GRANOLA",
+      "KS GRANOLA BAG"
+    ],
+    "size": "2 x 22 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2/3 cup (55g)",
+      "calories": 240,
+      "protein_g": 5,
+      "carbs_g": 36,
+      "fat_g": 9,
+      "fiber_g": 3,
+      "sugar_g": 14,
+      "sodium_mg": 60
+    },
+    "shelf_life_days": 180,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430588",
+    "upc": "096619430355",
+    "name": "Kirkland Signature Organic Diced Tomatoes",
+    "brand": "Kirkland Signature",
+    "category": "other",
+    "receipt_aliases": [
+      "KS ORG DICED TOM",
+      "KS DICED TOMATO"
+    ],
+    "size": "8 x 14.5 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1/2 cup (121g)",
+      "calories": 25,
+      "protein_g": 1,
+      "carbs_g": 6,
+      "fat_g": 0,
+      "fiber_g": 1,
+      "sugar_g": 4,
+      "sodium_mg": 150
+    },
+    "shelf_life_days": 1095,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "375012",
+    "upc": "096619375010",
+    "name": "Kirkland Signature Oven Roasted Turkey Breast",
+    "brand": "Kirkland Signature",
+    "category": "deli",
+    "receipt_aliases": [
+      "KS DELI TURKEY",
+      "KS OVN RST TRKY"
+    ],
+    "size": "2 x 1 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2 oz (56g)",
+      "calories": 60,
+      "protein_g": 12,
+      "carbs_g": 1,
+      "fat_g": 0.5,
+      "fiber_g": 0,
+      "sugar_g": 1,
+      "sodium_mg": 450
+    },
+    "shelf_life_days": 10,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "375036",
+    "upc": "096619375034",
+    "name": "Kirkland Signature Sliced Smoked Ham",
+    "brand": "Kirkland Signature",
+    "category": "deli",
+    "receipt_aliases": [
+      "KS DELI HAM SMKD",
+      "KS SLICED HAM"
+    ],
+    "size": "2 x 1 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2 oz (56g)",
+      "calories": 60,
+      "protein_g": 10,
+      "carbs_g": 2,
+      "fat_g": 1.5,
+      "fiber_g": 0,
+      "sugar_g": 1,
+      "sodium_mg": 520
+    },
+    "shelf_life_days": 10,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "375060",
+    "upc": "096619375058",
+    "name": "Kirkland Signature Chicken Caesar Salad",
+    "brand": "Kirkland Signature",
+    "category": "deli",
+    "receipt_aliases": [
+      "KS CHKN CASR SLD",
+      "KS CAESAR SALAD"
+    ],
+    "size": "2 x 11 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 container (312g)",
+      "calories": 380,
+      "protein_g": 30,
+      "carbs_g": 14,
+      "fat_g": 24,
+      "fiber_g": 3,
+      "sugar_g": 2,
+      "sodium_mg": 890
+    },
+    "shelf_life_days": 5,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "375084",
+    "upc": "096619375072",
+    "name": "Kirkland Signature Roast Beef",
+    "brand": "Kirkland Signature",
+    "category": "deli",
+    "receipt_aliases": [
+      "KS DELI RST BEEF",
+      "KS ROAST BEEF"
+    ],
+    "size": "1 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2 oz (56g)",
+      "calories": 80,
+      "protein_g": 14,
+      "carbs_g": 0,
+      "fat_g": 2.5,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 400
+    },
+    "shelf_life_days": 7,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "375108",
+    "upc": "096619375096",
+    "name": "Kirkland Signature Mediterranean Pasta Salad",
+    "brand": "Kirkland Signature",
+    "category": "deli",
+    "receipt_aliases": [
+      "KS MED PASTA SLD",
+      "KS PASTA SALAD"
+    ],
+    "size": "2 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2/3 cup (147g)",
+      "calories": 220,
+      "protein_g": 5,
+      "carbs_g": 22,
+      "fat_g": 13,
+      "fiber_g": 2,
+      "sugar_g": 4,
+      "sodium_mg": 510
+    },
+    "shelf_life_days": 5,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "375132",
+    "upc": "096619375119",
+    "name": "Kirkland Signature Chicken Salad",
+    "brand": "Kirkland Signature",
+    "category": "deli",
+    "receipt_aliases": [
+      "KS CHICKEN SALAD",
+      "KS CHKN SALAD"
+    ],
+    "size": "2 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1/2 cup (113g)",
+      "calories": 240,
+      "protein_g": 16,
+      "carbs_g": 6,
+      "fat_g": 18,
+      "fiber_g": 0,
+      "sugar_g": 3,
+      "sodium_mg": 480
+    },
+    "shelf_life_days": 5,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "375156",
+    "upc": "096619375133",
+    "name": "Kirkland Signature Mashed Potatoes",
+    "brand": "Kirkland Signature",
+    "category": "deli",
+    "receipt_aliases": [
+      "KS MASHED POTATO",
+      "KS MSHD POTATOES"
+    ],
+    "size": "4 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2/3 cup (140g)",
+      "calories": 180,
+      "protein_g": 3,
+      "carbs_g": 22,
+      "fat_g": 9,
+      "fiber_g": 1,
+      "sugar_g": 2,
+      "sodium_mg": 460
+    },
+    "shelf_life_days": 5,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "375180",
+    "upc": "096619375157",
+    "name": "Kirkland Signature Pepperoni Salami",
+    "brand": "Kirkland Signature",
+    "category": "deli",
+    "receipt_aliases": [
+      "KS PEPPERONI SLM",
+      "KS PEPPERONI"
+    ],
+    "size": "2 x 9 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 oz (28g)",
+      "calories": 140,
+      "protein_g": 6,
+      "carbs_g": 0,
+      "fat_g": 13,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 500
+    },
+    "shelf_life_days": 30,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "375204",
+    "upc": "096619375171",
+    "name": "Kirkland Signature Genoa Salami",
+    "brand": "Kirkland Signature",
+    "category": "deli",
+    "receipt_aliases": [
+      "KS GENOA SALAMI",
+      "KS GENOA SLM"
+    ],
+    "size": "2 x 8 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 oz (28g)",
+      "calories": 110,
+      "protein_g": 7,
+      "carbs_g": 0,
+      "fat_g": 9,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 520
+    },
+    "shelf_life_days": 30,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "430612",
+    "upc": "096619430379",
+    "name": "Kirkland Signature Organic Creamy Peanut Butter",
+    "brand": "Kirkland Signature",
+    "category": "condiments",
+    "receipt_aliases": [
+      "KS ORG PNT BUTTR",
+      "KS PB ORGANIC"
+    ],
+    "size": "2 x 28 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2 tbsp (32g)",
+      "calories": 190,
+      "protein_g": 7,
+      "carbs_g": 7,
+      "fat_g": 16,
+      "fiber_g": 2,
+      "sugar_g": 2,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430636",
+    "upc": "021130502370",
+    "name": "Kraft Grated Parmesan Cheese",
+    "brand": "Kraft",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KRAFT PARM GRATE",
+      "KRAFT GRTED PARM"
+    ],
+    "size": "24 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2 tsp (5g)",
+      "calories": 20,
+      "protein_g": 2,
+      "carbs_g": 0,
+      "fat_g": 1.5,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 85
+    },
+    "shelf_life_days": 180,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "520200",
+    "upc": "049000050059",
+    "name": "Coca-Cola Classic",
+    "brand": "Coca-Cola",
+    "category": "beverages",
+    "receipt_aliases": [
+      "COKE CLASSIC",
+      "COCA COLA CAN"
+    ],
+    "size": "35 x 12 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 can (355ml)",
+      "calories": 140,
+      "protein_g": 0,
+      "carbs_g": 39,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 39,
+      "sodium_mg": 45
+    },
+    "shelf_life_days": 270,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "839410",
+    "upc": "096619839407",
+    "name": "Kirkland Signature Frozen Spinach",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS FRZ SPINACH",
+      "KS FROZEN SPNCH"
+    ],
+    "size": "3 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "3/4 cup (85g)",
+      "calories": 20,
+      "protein_g": 3,
+      "carbs_g": 3,
+      "fat_g": 0,
+      "fiber_g": 2,
+      "sugar_g": 0,
+      "sodium_mg": 80
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "839434",
+    "upc": "096619839421",
+    "name": "Kirkland Signature Frozen Green Beans",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS FRZ GRN BEANS",
+      "KS FROZEN GRN BN"
+    ],
+    "size": "4 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2/3 cup (83g)",
+      "calories": 25,
+      "protein_g": 1,
+      "carbs_g": 5,
+      "fat_g": 0,
+      "fiber_g": 2,
+      "sugar_g": 2,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "245701",
+    "upc": "096619245708",
+    "name": "Kirkland Signature Chicken Pot Pie",
+    "brand": "Kirkland Signature",
+    "category": "deli",
+    "receipt_aliases": [
+      "KS CHKN POT PIE",
+      "KS CHICKEN PPIE"
+    ],
+    "size": "64 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 cup (230g)",
+      "calories": 340,
+      "protein_g": 14,
+      "carbs_g": 30,
+      "fat_g": 19,
+      "fiber_g": 2,
+      "sugar_g": 3,
+      "sodium_mg": 730
+    },
+    "shelf_life_days": 5,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "204073",
+    "upc": "096619204072",
+    "name": "Kirkland Signature Organic Greek Nonfat Yogurt Plain",
+    "brand": "Kirkland Signature",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KS ORG GREEK PLN",
+      "KS GRK YGRT PLN"
+    ],
+    "size": "48 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "3/4 cup (170g)",
+      "calories": 100,
+      "protein_g": 17,
+      "carbs_g": 7,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 5,
+      "sodium_mg": 70
+    },
+    "shelf_life_days": 21,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "610645",
+    "upc": "096619610633",
+    "name": "Kirkland Signature House Blend Coffee Whole Bean",
+    "brand": "Kirkland Signature",
+    "category": "beverages",
+    "receipt_aliases": [
+      "KS HOUSE BLEND",
+      "KS COFFEE HOUSE"
+    ],
+    "size": "2.5 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2 tbsp (10g)",
+      "calories": 0,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "182047",
+    "upc": "096619182043",
+    "name": "Kirkland Signature Butter Salted",
+    "brand": "Kirkland Signature",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KS SALTED BUTTER",
+      "KS BUTTER SALT"
+    ],
+    "size": "4 x 4 oz sticks",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 tbsp (14g)",
+      "calories": 100,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 11,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 90
+    },
+    "shelf_life_days": 60,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "610669",
+    "upc": "762111010889",
+    "name": "Starbucks French Roast Whole Bean Coffee",
+    "brand": "Starbucks",
+    "category": "beverages",
+    "receipt_aliases": [
+      "SBUX FRENCH ROST",
+      "STARBCKS FRNCH R"
+    ],
+    "size": "2.5 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2 tbsp (10g)",
+      "calories": 0,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "395161",
+    "upc": "016000126763",
+    "name": "Annie's Organic White Cheddar Bunny Crackers",
+    "brand": "Annie's",
+    "category": "snacks",
+    "receipt_aliases": [
+      "ANNIES BUNNY CRCK",
+      "ANNIES WHT CHDR"
+    ],
+    "size": "26 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "30 crackers (30g)",
+      "calories": 130,
+      "protein_g": 3,
+      "carbs_g": 20,
+      "fat_g": 4,
+      "fiber_g": 1,
+      "sugar_g": 1,
+      "sodium_mg": 240
+    },
+    "shelf_life_days": 270,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430660",
+    "upc": "042187005584",
+    "name": "Tillamook Medium Cheddar Cheese Block",
+    "brand": "Tillamook",
+    "category": "dairy",
+    "receipt_aliases": [
+      "TILLAMK MED CHDR",
+      "TILLAMOOK CHEDDR"
+    ],
+    "size": "2.5 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 oz (28g)",
+      "calories": 110,
+      "protein_g": 7,
+      "carbs_g": 0,
+      "fat_g": 9,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 170
+    },
+    "shelf_life_days": 60,
+    "storage": "refrigerated"
+  },
+  {
+    "item_number": "562019",
+    "upc": "096619562012",
+    "name": "Kirkland Signature Organic Applesauce Pouches",
+    "brand": "Kirkland Signature",
+    "category": "snacks",
+    "receipt_aliases": [
+      "KS ORG APPLESAUC",
+      "KS APPLESAUCE"
+    ],
+    "size": "24 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 pouch (90g)",
+      "calories": 45,
+      "protein_g": 0,
+      "carbs_g": 11,
+      "fat_g": 0,
+      "fiber_g": 1,
+      "sugar_g": 9,
+      "sodium_mg": 5
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "653021",
+    "upc": "",
+    "name": "Organic Celery Hearts",
+    "brand": "Kirkland Signature",
+    "category": "vegetables",
+    "receipt_aliases": [
+      "ORG CELERY HEART",
+      "ORG CELERY HRT"
+    ],
+    "size": "4 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2 stalks (110g)",
+      "calories": 15,
+      "protein_g": 1,
+      "carbs_g": 3,
+      "fat_g": 0,
+      "fiber_g": 2,
+      "sugar_g": 1,
+      "sodium_mg": 80
+    },
+    "shelf_life_days": 14,
+    "storage": "produce"
+  },
+  {
+    "item_number": "502941",
+    "upc": "",
+    "name": "Organic Carrots",
+    "brand": "Kirkland Signature",
+    "category": "vegetables",
+    "receipt_aliases": [
+      "ORG CARROTS",
+      "ORG CARROT BAG"
+    ],
+    "size": "10 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 medium (61g)",
+      "calories": 25,
+      "protein_g": 0.6,
+      "carbs_g": 6,
+      "fat_g": 0,
+      "fiber_g": 1.7,
+      "sugar_g": 3,
+      "sodium_mg": 42
+    },
+    "shelf_life_days": 21,
+    "storage": "produce"
+  },
+  {
+    "item_number": "452063",
+    "upc": "",
+    "name": "Sweet Potatoes",
+    "brand": "Kirkland Signature",
+    "category": "vegetables",
+    "receipt_aliases": [
+      "SWEET POTATOES",
+      "SWT POTATO BAG"
+    ],
+    "size": "5 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 medium (130g)",
+      "calories": 112,
+      "protein_g": 2,
+      "carbs_g": 26,
+      "fat_g": 0,
+      "fiber_g": 4,
+      "sugar_g": 5,
+      "sodium_mg": 70
+    },
+    "shelf_life_days": 21,
+    "storage": "produce"
+  },
+  {
+    "item_number": "651118",
+    "upc": "",
+    "name": "Organic Kale",
+    "brand": "Earthbound Farm",
+    "category": "vegetables",
+    "receipt_aliases": [
+      "ORG KALE",
+      "ORG KALE BAG"
+    ],
+    "size": "16 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2 cups (67g)",
+      "calories": 35,
+      "protein_g": 2,
+      "carbs_g": 6,
+      "fat_g": 0.5,
+      "fiber_g": 2,
+      "sugar_g": 1,
+      "sodium_mg": 25
+    },
+    "shelf_life_days": 7,
+    "storage": "produce"
+  },
+  {
+    "item_number": "563945",
+    "upc": "",
+    "name": "Fuji Apples",
+    "brand": "Rainier Fruit",
+    "category": "fruits",
+    "receipt_aliases": [
+      "FUJI APPLES",
+      "FUJI APPLE BAG"
+    ],
+    "size": "5 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 medium (182g)",
+      "calories": 95,
+      "protein_g": 0.5,
+      "carbs_g": 25,
+      "fat_g": 0.3,
+      "fiber_g": 4.4,
+      "sugar_g": 19,
+      "sodium_mg": 2
+    },
+    "shelf_life_days": 14,
+    "storage": "produce"
+  },
+  {
+    "item_number": "901287",
+    "upc": "096619901284",
+    "name": "Kirkland Signature Chocolate Chips",
+    "brand": "Kirkland Signature",
+    "category": "other",
+    "receipt_aliases": [
+      "KS CHOC CHIPS",
+      "KS CHOCOLTE CHIP"
+    ],
+    "size": "4.5 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 tbsp (15g)",
+      "calories": 70,
+      "protein_g": 1,
+      "carbs_g": 9,
+      "fat_g": 4,
+      "fiber_g": 1,
+      "sugar_g": 7,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430684",
+    "upc": "096619430393",
+    "name": "Kirkland Signature Organic Tomato Paste",
+    "brand": "Kirkland Signature",
+    "category": "other",
+    "receipt_aliases": [
+      "KS ORG TMTO PAST",
+      "KS TOMATO PASTE"
+    ],
+    "size": "12 x 6 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2 tbsp (33g)",
+      "calories": 30,
+      "protein_g": 1,
+      "carbs_g": 6,
+      "fat_g": 0,
+      "fiber_g": 1,
+      "sugar_g": 4,
+      "sodium_mg": 20
+    },
+    "shelf_life_days": 1095,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430708",
+    "upc": "020357200095",
+    "name": "Thai Kitchen Coconut Milk",
+    "brand": "Thai Kitchen",
+    "category": "other",
+    "receipt_aliases": [
+      "THAI KITCH COCNT",
+      "THAI COCONUT MLK"
+    ],
+    "size": "6 x 13.66 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1/3 cup (80ml)",
+      "calories": 140,
+      "protein_g": 1,
+      "carbs_g": 2,
+      "fat_g": 14,
+      "fiber_g": 0,
+      "sugar_g": 1,
+      "sodium_mg": 15
+    },
+    "shelf_life_days": 730,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430732",
+    "upc": "096619430416",
+    "name": "Kirkland Signature Canola Oil",
+    "brand": "Kirkland Signature",
+    "category": "condiments",
+    "receipt_aliases": [
+      "KS CANOLA OIL",
+      "KS CANOLA"
+    ],
+    "size": "3 qt",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 tbsp (14g)",
+      "calories": 120,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 14,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 730,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430756",
+    "upc": "096619430430",
+    "name": "Kirkland Signature White Flour All Purpose",
+    "brand": "Kirkland Signature",
+    "category": "grains",
+    "receipt_aliases": [
+      "KS AP FLOUR",
+      "KS ALL PURP FLUR"
+    ],
+    "size": "25 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1/4 cup (30g)",
+      "calories": 110,
+      "protein_g": 3,
+      "carbs_g": 23,
+      "fat_g": 0,
+      "fiber_g": 1,
+      "sugar_g": 0,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430780",
+    "upc": "096619430454",
+    "name": "Kirkland Signature Organic Sugar",
+    "brand": "Kirkland Signature",
+    "category": "other",
+    "receipt_aliases": [
+      "KS ORG SUGAR",
+      "KS SUGAR ORGANIC"
+    ],
+    "size": "10 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 tsp (4g)",
+      "calories": 15,
+      "protein_g": 0,
+      "carbs_g": 4,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 4,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 1095,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "728573",
+    "upc": "",
+    "name": "Organic Lemons",
+    "brand": "Sunkist",
+    "category": "fruits",
+    "receipt_aliases": [
+      "ORG LEMONS",
+      "ORG LEMON BAG"
+    ],
+    "size": "5 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 medium (58g)",
+      "calories": 15,
+      "protein_g": 0.6,
+      "carbs_g": 5,
+      "fat_g": 0.2,
+      "fiber_g": 1.6,
+      "sugar_g": 1.5,
+      "sodium_mg": 1
+    },
+    "shelf_life_days": 21,
+    "storage": "produce"
+  },
+  {
+    "item_number": "502965",
+    "upc": "",
+    "name": "Garlic Bulbs",
+    "brand": "Christopher Ranch",
+    "category": "vegetables",
+    "receipt_aliases": [
+      "GARLIC BULBS",
+      "GARLIC BAG"
+    ],
+    "size": "3 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "3 cloves (9g)",
+      "calories": 15,
+      "protein_g": 0.6,
+      "carbs_g": 3,
+      "fat_g": 0,
+      "fiber_g": 0.2,
+      "sugar_g": 0.1,
+      "sodium_mg": 2
+    },
+    "shelf_life_days": 30,
+    "storage": "produce"
+  },
+  {
+    "item_number": "856036",
+    "upc": "",
+    "name": "Grape Tomatoes",
+    "brand": "Nature Sweet",
+    "category": "vegetables",
+    "receipt_aliases": [
+      "GRAPE TOMATOES",
+      "GRAPE TMTO"
+    ],
+    "size": "2 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "5 tomatoes (75g)",
+      "calories": 15,
+      "protein_g": 0.5,
+      "carbs_g": 3,
+      "fat_g": 0,
+      "fiber_g": 1,
+      "sugar_g": 2,
+      "sodium_mg": 3
+    },
+    "shelf_life_days": 10,
+    "storage": "produce"
+  },
+  {
+    "item_number": "839458",
+    "upc": "096619839445",
+    "name": "Kirkland Signature Frozen Mixed Vegetables",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS FRZ MXD VEGTB",
+      "KS FROZEN MXD VG"
+    ],
+    "size": "5 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2/3 cup (85g)",
+      "calories": 50,
+      "protein_g": 2,
+      "carbs_g": 10,
+      "fat_g": 0,
+      "fiber_g": 2,
+      "sugar_g": 3,
+      "sodium_mg": 25
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "592058",
+    "upc": "052179001237",
+    "name": "Ajinomoto Yakitori Chicken with Japanese-Style Fried Rice",
+    "brand": "Ajinomoto",
+    "category": "frozen",
+    "receipt_aliases": [
+      "AJINOMTO YAKITOR",
+      "AJINOMOTO CKN RC"
+    ],
+    "size": "54 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 cup (227g)",
+      "calories": 340,
+      "protein_g": 16,
+      "carbs_g": 48,
+      "fat_g": 10,
+      "fiber_g": 2,
+      "sugar_g": 8,
+      "sodium_mg": 810
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "430804",
+    "upc": "096619430478",
+    "name": "Kirkland Signature Balsamic Vinegar of Modena",
+    "brand": "Kirkland Signature",
+    "category": "condiments",
+    "receipt_aliases": [
+      "KS BALSAMIC VNGR",
+      "KS BALSAMIC"
+    ],
+    "size": "1L",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 tbsp (15ml)",
+      "calories": 15,
+      "protein_g": 0,
+      "carbs_g": 3,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 3,
+      "sodium_mg": 10
+    },
+    "shelf_life_days": 1095,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430828",
+    "upc": "041303010600",
+    "name": "Best Foods Real Mayonnaise",
+    "brand": "Best Foods",
+    "category": "condiments",
+    "receipt_aliases": [
+      "BEST FOODS MAYO",
+      "BESTFDS REAL MAY"
+    ],
+    "size": "2 x 36 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 tbsp (13g)",
+      "calories": 90,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 10,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 90
+    },
+    "shelf_life_days": 180,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430852",
+    "upc": "096619430492",
+    "name": "Kirkland Signature Avocado Oil",
+    "brand": "Kirkland Signature",
+    "category": "condiments",
+    "receipt_aliases": [
+      "KS AVOCADO OIL",
+      "KS AVO OIL"
+    ],
+    "size": "2L",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 tbsp (14g)",
+      "calories": 120,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 14,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430876",
+    "upc": "011110826695",
+    "name": "Kodiak Cakes Power Cakes Flapjack Mix",
+    "brand": "Kodiak Cakes",
+    "category": "grains",
+    "receipt_aliases": [
+      "KODIAK PWR CAKES",
+      "KODIAK FLAPJACK"
+    ],
+    "size": "4.5 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1/2 cup mix (53g)",
+      "calories": 190,
+      "protein_g": 14,
+      "carbs_g": 30,
+      "fat_g": 2,
+      "fiber_g": 5,
+      "sugar_g": 3,
+      "sodium_mg": 450
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "430900",
+    "upc": "096619430515",
+    "name": "Kirkland Signature Organic Chia Seeds",
+    "brand": "Kirkland Signature",
+    "category": "grains",
+    "receipt_aliases": [
+      "KS ORG CHIA SEED",
+      "KS CHIA SEEDS"
+    ],
+    "size": "2 lb",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "2 tbsp (28g)",
+      "calories": 140,
+      "protein_g": 5,
+      "carbs_g": 12,
+      "fat_g": 9,
+      "fiber_g": 10,
+      "sugar_g": 0,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 365,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "458287",
+    "upc": "",
+    "name": "G.H. Cretors Chicago Mix Popcorn",
+    "brand": "G.H. Cretors",
+    "category": "snacks",
+    "receipt_aliases": [
+      "CRETORS MIX",
+      "GH CRETORS CHI MX",
+      "CRETORS CHICAGO"
+    ],
+    "size": "24 oz",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 oz (28g)",
+      "calories": 140,
+      "protein_g": 2,
+      "carbs_g": 16,
+      "fat_g": 8,
+      "fiber_g": 1,
+      "sugar_g": 7,
+      "sodium_mg": 180
+    },
+    "shelf_life_days": 90,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "19454",
+    "upc": "",
+    "name": "Kirkland Signature Whole Wheat Bread",
+    "brand": "Kirkland Signature",
+    "category": "bakery",
+    "receipt_aliases": [
+      "KS WHEAT BRD",
+      "KS WHL WHEAT BRD",
+      "KS WHEAT BREAD"
+    ],
+    "size": "2 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 slice (43g)",
+      "calories": 110,
+      "protein_g": 4,
+      "carbs_g": 21,
+      "fat_g": 1.5,
+      "fiber_g": 3,
+      "sugar_g": 3,
+      "sodium_mg": 180
+    },
+    "shelf_life_days": 7,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "1089695",
+    "upc": "",
+    "name": "SkinnyPop Original Popcorn Snack Packs",
+    "brand": "SkinnyPop",
+    "category": "snacks",
+    "receipt_aliases": [
+      "SKINNYPOP 14",
+      "SKINNYPOP SNKPK",
+      "SKINNY POP"
+    ],
+    "size": "14 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 bag (18g)",
+      "calories": 100,
+      "protein_g": 2,
+      "carbs_g": 10,
+      "fat_g": 6,
+      "fiber_g": 2,
+      "sugar_g": 0,
+      "sodium_mg": 75
+    },
+    "shelf_life_days": 120,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "1082888",
+    "upc": "",
+    "name": "Royal Asia Vegetable Spring Rolls with Pork",
+    "brand": "Royal Asia",
+    "category": "frozen",
+    "receipt_aliases": [
+      "PORK EGGROLL",
+      "PORK EGG ROLL",
+      "ROYAL ASIA EGGRL"
+    ],
+    "size": "50 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "3 rolls (84g)",
+      "calories": 130,
+      "protein_g": 5,
+      "carbs_g": 19,
+      "fat_g": 4,
+      "fiber_g": 1,
+      "sugar_g": 2,
+      "sodium_mg": 320
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "114900",
+    "upc": "",
+    "name": "Bibigo Steamed Chicken & Vegetable Dumplings Bowl",
+    "brand": "Bibigo",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KINGS BOWL",
+      "BIBIGO BOWL",
+      "BIBIGO DUMPLING"
+    ],
+    "size": "6 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 bowl (269g)",
+      "calories": 350,
+      "protein_g": 14,
+      "carbs_g": 51,
+      "fat_g": 10,
+      "fiber_g": 3,
+      "sugar_g": 8,
+      "sodium_mg": 680
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen"
+  },
+  {
+    "item_number": "464292",
+    "upc": "",
+    "name": "Maruchan Yakisoba Teriyaki Beef Flavor",
+    "brand": "Maruchan",
+    "category": "grains",
+    "receipt_aliases": [
+      "YAKISOBA",
+      "MARUCHAN YAKISOBA",
+      "YAKISOBA TERYAKI"
+    ],
+    "size": "8 ct",
+    "image_url": "",
+    "nutrition": {
+      "serving_size": "1 container (113g)",
+      "calories": 370,
+      "protein_g": 8,
+      "carbs_g": 52,
+      "fat_g": 15,
+      "fiber_g": 2,
+      "sugar_g": 7,
+      "sodium_mg": 1220
+    },
+    "shelf_life_days": 180,
+    "storage": "pantry"
+  },
+  {
+    "item_number": "184901",
+    "upc": "096619184908",
+    "name": "Kirkland Signature Beef Stew Meat",
+    "brand": "Kirkland Signature",
+    "category": "meat",
+    "receipt_aliases": [
+      "KS BEEF STEW MT",
+      "KS BF STEW"
+    ],
+    "size": "3 lb",
+    "nutrition": {
+      "serving_size": "4 oz",
+      "calories": 180,
+      "protein_g": 25,
+      "carbs_g": 0,
+      "fat_g": 8,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 65
+    },
+    "shelf_life_days": 4,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "218754",
+    "upc": "096619218758",
+    "name": "Kirkland Signature Pork Tenderloin",
+    "brand": "Kirkland Signature",
+    "category": "meat",
+    "receipt_aliases": [
+      "KS PRK TNDRLOIN",
+      "KS PORK TEND"
+    ],
+    "size": "4 lb",
+    "nutrition": {
+      "serving_size": "4 oz",
+      "calories": 120,
+      "protein_g": 22,
+      "carbs_g": 0,
+      "fat_g": 3,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 55
+    },
+    "shelf_life_days": 5,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "390198",
+    "upc": "096619390192",
+    "name": "Kirkland Signature Smoked Salmon",
+    "brand": "Kirkland Signature",
+    "category": "meat",
+    "receipt_aliases": [
+      "KS SMKD SALMON",
+      "KS SMK SLMN"
+    ],
+    "size": "12 oz",
+    "nutrition": {
+      "serving_size": "2 oz",
+      "calories": 90,
+      "protein_g": 14,
+      "carbs_g": 0,
+      "fat_g": 3.5,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 580
+    },
+    "shelf_life_days": 14,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "301870",
+    "upc": "096619301874",
+    "name": "Kirkland Signature Chicken Drumsticks",
+    "brand": "Kirkland Signature",
+    "category": "meat",
+    "receipt_aliases": [
+      "KS CHKN DRMSTK",
+      "KS DRUMSTICKS"
+    ],
+    "size": "7 lb",
+    "nutrition": {
+      "serving_size": "4 oz",
+      "calories": 170,
+      "protein_g": 20,
+      "carbs_g": 0,
+      "fat_g": 10,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 85
+    },
+    "shelf_life_days": 4,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "412873",
+    "upc": "096619412877",
+    "name": "Kirkland Signature Turkey Burgers",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS TRKY BURGR",
+      "KS TURKEY BURG"
+    ],
+    "size": "12 ct",
+    "nutrition": {
+      "serving_size": "1 patty (151g)",
+      "calories": 200,
+      "protein_g": 24,
+      "carbs_g": 1,
+      "fat_g": 11,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 120
+    },
+    "shelf_life_days": 180,
+    "storage": "frozen",
+    "image_url": ""
+  },
+  {
+    "item_number": "467367",
+    "upc": "096619467361",
+    "name": "Kirkland Signature Salmon Burgers",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS SLMN BURGR",
+      "KS SALMON BURG"
+    ],
+    "size": "12 ct",
+    "nutrition": {
+      "serving_size": "1 burger (113g)",
+      "calories": 170,
+      "protein_g": 20,
+      "carbs_g": 6,
+      "fat_g": 7,
+      "fiber_g": 2,
+      "sugar_g": 1,
+      "sodium_mg": 380
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen",
+    "image_url": ""
+  },
+  {
+    "item_number": "501740",
+    "upc": "096619501744",
+    "name": "Kirkland Signature Mahi Mahi Fillets",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS MAHI MAHI",
+      "KS MAHI FLT"
+    ],
+    "size": "3 lb",
+    "nutrition": {
+      "serving_size": "4 oz",
+      "calories": 90,
+      "protein_g": 20,
+      "carbs_g": 0,
+      "fat_g": 1,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 80
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen",
+    "image_url": ""
+  },
+  {
+    "item_number": "501764",
+    "upc": "096619501768",
+    "name": "Kirkland Signature Cod Fillets",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS COD FILLET",
+      "KS COD FLT"
+    ],
+    "size": "4 lb",
+    "nutrition": {
+      "serving_size": "4 oz",
+      "calories": 90,
+      "protein_g": 20,
+      "carbs_g": 0,
+      "fat_g": 1,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 75
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen",
+    "image_url": ""
+  },
+  {
+    "item_number": "249989",
+    "upc": "096619249983",
+    "name": "Kirkland Signature Beef Jerky",
+    "brand": "Kirkland Signature",
+    "category": "snacks",
+    "receipt_aliases": [
+      "KS BEEF JERKY",
+      "KS BF JRKY"
+    ],
+    "size": "12 oz",
+    "nutrition": {
+      "serving_size": "1 oz",
+      "calories": 80,
+      "protein_g": 13,
+      "carbs_g": 5,
+      "fat_g": 1,
+      "fiber_g": 0,
+      "sugar_g": 4,
+      "sodium_mg": 490
+    },
+    "shelf_life_days": 180,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "184925",
+    "upc": "096619184922",
+    "name": "Kirkland Signature Beef Short Ribs",
+    "brand": "Kirkland Signature",
+    "category": "meat",
+    "receipt_aliases": [
+      "KS BF SHORT RIB",
+      "KS SHRT RIBS"
+    ],
+    "size": "5 lb",
+    "nutrition": {
+      "serving_size": "4 oz",
+      "calories": 290,
+      "protein_g": 21,
+      "carbs_g": 0,
+      "fat_g": 22,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 70
+    },
+    "shelf_life_days": 4,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "355638",
+    "upc": "096619355632",
+    "name": "Kirkland Signature Chicken Sausage Links",
+    "brand": "Kirkland Signature",
+    "category": "meat",
+    "receipt_aliases": [
+      "KS CHKN SAUSAGE",
+      "KS CHKN SAU LNK"
+    ],
+    "size": "4 lb",
+    "nutrition": {
+      "serving_size": "1 link (84g)",
+      "calories": 140,
+      "protein_g": 17,
+      "carbs_g": 3,
+      "fat_g": 7,
+      "fiber_g": 0,
+      "sugar_g": 2,
+      "sodium_mg": 590
+    },
+    "shelf_life_days": 14,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "192375",
+    "upc": "096619192379",
+    "name": "Kirkland Signature Corned Beef Brisket",
+    "brand": "Kirkland Signature",
+    "category": "meat",
+    "receipt_aliases": [
+      "KS CORNED BEEF",
+      "KS CRN BF BRSK"
+    ],
+    "size": "4 lb",
+    "nutrition": {
+      "serving_size": "3 oz",
+      "calories": 210,
+      "protein_g": 15,
+      "carbs_g": 0,
+      "fat_g": 16,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 810
+    },
+    "shelf_life_days": 7,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "282940",
+    "upc": "096619282944",
+    "name": "Kirkland Signature Marinated Chicken Wings",
+    "brand": "Kirkland Signature",
+    "category": "meat",
+    "receipt_aliases": [
+      "KS MAR CHKN WNG",
+      "KS MARNATED WNG"
+    ],
+    "size": "5 lb",
+    "nutrition": {
+      "serving_size": "4 oz",
+      "calories": 210,
+      "protein_g": 18,
+      "carbs_g": 3,
+      "fat_g": 14,
+      "fiber_g": 0,
+      "sugar_g": 2,
+      "sodium_mg": 420
+    },
+    "shelf_life_days": 5,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "501411",
+    "upc": "096619501416",
+    "name": "Kirkland Signature Colby Jack Cheese",
+    "brand": "Kirkland Signature",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KS COLBY JACK",
+      "KS CLBY JCK CHS"
+    ],
+    "size": "2 lb",
+    "nutrition": {
+      "serving_size": "1 oz",
+      "calories": 110,
+      "protein_g": 7,
+      "carbs_g": 0,
+      "fat_g": 9,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 190
+    },
+    "shelf_life_days": 30,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "501425",
+    "upc": "096619501423",
+    "name": "Kirkland Signature Sliced Swiss Cheese",
+    "brand": "Kirkland Signature",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KS SLC SWISS",
+      "KS SWISS CHS"
+    ],
+    "size": "2 lb",
+    "nutrition": {
+      "serving_size": "1 slice (21g)",
+      "calories": 80,
+      "protein_g": 6,
+      "carbs_g": 0,
+      "fat_g": 6,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 40
+    },
+    "shelf_life_days": 30,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "501439",
+    "upc": "096619501437",
+    "name": "Kirkland Signature Provolone Cheese Sliced",
+    "brand": "Kirkland Signature",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KS PROVOLONE",
+      "KS PROV CHS SLC"
+    ],
+    "size": "2 lb",
+    "nutrition": {
+      "serving_size": "1 slice (21g)",
+      "calories": 70,
+      "protein_g": 5,
+      "carbs_g": 0,
+      "fat_g": 5,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 140
+    },
+    "shelf_life_days": 30,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "301596",
+    "upc": "096619301591",
+    "name": "Kirkland Signature Half and Half",
+    "brand": "Kirkland Signature",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KS HALF & HALF",
+      "KS HLF N HLF"
+    ],
+    "size": "64 oz",
+    "nutrition": {
+      "serving_size": "2 tbsp",
+      "calories": 40,
+      "protein_g": 1,
+      "carbs_g": 1,
+      "fat_g": 3.5,
+      "fiber_g": 0,
+      "sugar_g": 1,
+      "sodium_mg": 20
+    },
+    "shelf_life_days": 14,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "392129",
+    "upc": "096619392123",
+    "name": "Kirkland Signature Sour Cream",
+    "brand": "Kirkland Signature",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KS SOUR CREAM",
+      "KS SR CRM"
+    ],
+    "size": "3 lb",
+    "nutrition": {
+      "serving_size": "2 tbsp",
+      "calories": 60,
+      "protein_g": 1,
+      "carbs_g": 1,
+      "fat_g": 5,
+      "fiber_g": 0,
+      "sugar_g": 1,
+      "sodium_mg": 20
+    },
+    "shelf_life_days": 21,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "421598",
+    "upc": "096619421592",
+    "name": "Kirkland Signature Ricotta Cheese",
+    "brand": "Kirkland Signature",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KS RICOTTA",
+      "KS RICTA CHS"
+    ],
+    "size": "3 lb",
+    "nutrition": {
+      "serving_size": "1/4 cup",
+      "calories": 110,
+      "protein_g": 7,
+      "carbs_g": 3,
+      "fat_g": 8,
+      "fiber_g": 0,
+      "sugar_g": 1,
+      "sodium_mg": 60
+    },
+    "shelf_life_days": 14,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "109352",
+    "upc": "096619109356",
+    "name": "Kirkland Signature Liquid Egg Whites",
+    "brand": "Kirkland Signature",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KS EGG WHITES",
+      "KS LQD EGG WHT"
+    ],
+    "size": "2 x 16 oz",
+    "nutrition": {
+      "serving_size": "3 tbsp (46ml)",
+      "calories": 25,
+      "protein_g": 5,
+      "carbs_g": 0,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 75
+    },
+    "shelf_life_days": 14,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "582065",
+    "upc": "846548000975",
+    "name": "Chobani Non-Fat Greek Yogurt Vanilla",
+    "brand": "Chobani",
+    "category": "dairy",
+    "receipt_aliases": [
+      "CHOBANI VAN YGT",
+      "CHOBANI GREEK"
+    ],
+    "size": "4 x 5.3 oz",
+    "nutrition": {
+      "serving_size": "5.3 oz",
+      "calories": 120,
+      "protein_g": 15,
+      "carbs_g": 15,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 12,
+      "sodium_mg": 55
+    },
+    "shelf_life_days": 14,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "563314",
+    "upc": "096619563318",
+    "name": "Kirkland Signature Spinach Artichoke Dip",
+    "brand": "Kirkland Signature",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KS SPIN ART DIP",
+      "KS SPINACH DIP"
+    ],
+    "size": "24 oz",
+    "nutrition": {
+      "serving_size": "2 tbsp",
+      "calories": 60,
+      "protein_g": 2,
+      "carbs_g": 3,
+      "fat_g": 5,
+      "fiber_g": 0,
+      "sugar_g": 1,
+      "sodium_mg": 160
+    },
+    "shelf_life_days": 10,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "812073",
+    "upc": "000000049247",
+    "name": "Organic Mini Watermelon",
+    "brand": null,
+    "category": "fruits",
+    "receipt_aliases": [
+      "ORG MINI WTRM",
+      "ORG WATERMELON"
+    ],
+    "size": "1 ct",
+    "nutrition": {
+      "serving_size": "2 cups diced",
+      "calories": 80,
+      "protein_g": 1,
+      "carbs_g": 21,
+      "fat_g": 0,
+      "fiber_g": 1,
+      "sugar_g": 17,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 10,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "812097",
+    "upc": "000000094011",
+    "name": "Golden Pineapple",
+    "brand": null,
+    "category": "fruits",
+    "receipt_aliases": [
+      "PINEAPPLE GOLD",
+      "GOLDEN PNAPPLE"
+    ],
+    "size": "1 ct",
+    "nutrition": {
+      "serving_size": "1 cup chunks",
+      "calories": 82,
+      "protein_g": 1,
+      "carbs_g": 22,
+      "fat_g": 0,
+      "fiber_g": 2,
+      "sugar_g": 16,
+      "sodium_mg": 2
+    },
+    "shelf_life_days": 5,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "839234",
+    "upc": "000000071583",
+    "name": "White Mushrooms Sliced",
+    "brand": null,
+    "category": "vegetables",
+    "receipt_aliases": [
+      "MUSH SLC WHT",
+      "WHITE MUSHROOM"
+    ],
+    "size": "24 oz",
+    "nutrition": {
+      "serving_size": "1 cup",
+      "calories": 15,
+      "protein_g": 2,
+      "carbs_g": 2,
+      "fat_g": 0,
+      "fiber_g": 1,
+      "sugar_g": 1,
+      "sodium_mg": 4
+    },
+    "shelf_life_days": 7,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "502989",
+    "upc": "000000094627",
+    "name": "Green Onions Scallions",
+    "brand": null,
+    "category": "vegetables",
+    "receipt_aliases": [
+      "GRN ONION",
+      "SCALLIONS"
+    ],
+    "size": "6 ct",
+    "nutrition": {
+      "serving_size": "1/4 cup chopped",
+      "calories": 8,
+      "protein_g": 0,
+      "carbs_g": 2,
+      "fat_g": 0,
+      "fiber_g": 1,
+      "sugar_g": 1,
+      "sodium_mg": 4
+    },
+    "shelf_life_days": 7,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "839258",
+    "upc": "000000094262",
+    "name": "Organic Zucchini",
+    "brand": null,
+    "category": "vegetables",
+    "receipt_aliases": [
+      "ORG ZUCCHINI",
+      "ORG ZUCH"
+    ],
+    "size": "3 lb",
+    "nutrition": {
+      "serving_size": "1 medium",
+      "calories": 33,
+      "protein_g": 2,
+      "carbs_g": 6,
+      "fat_g": 1,
+      "fiber_g": 2,
+      "sugar_g": 5,
+      "sodium_mg": 16
+    },
+    "shelf_life_days": 7,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "839282",
+    "upc": "000000094694",
+    "name": "Sugar Snap Peas",
+    "brand": null,
+    "category": "vegetables",
+    "receipt_aliases": [
+      "SNAP PEAS",
+      "SGR SNAP PEA"
+    ],
+    "size": "2 lb",
+    "nutrition": {
+      "serving_size": "1 cup",
+      "calories": 35,
+      "protein_g": 2,
+      "carbs_g": 6,
+      "fat_g": 0,
+      "fiber_g": 2,
+      "sugar_g": 3,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 5,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "728597",
+    "upc": "000000094771",
+    "name": "Organic Limes",
+    "brand": null,
+    "category": "fruits",
+    "receipt_aliases": [
+      "ORG LIMES",
+      "ORGANIC LIME"
+    ],
+    "size": "3 lb bag",
+    "nutrition": {
+      "serving_size": "1 lime",
+      "calories": 20,
+      "protein_g": 0,
+      "carbs_g": 7,
+      "fat_g": 0,
+      "fiber_g": 2,
+      "sugar_g": 1,
+      "sodium_mg": 1
+    },
+    "shelf_life_days": 14,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "728621",
+    "upc": "000000033383",
+    "name": "Blackberries",
+    "brand": null,
+    "category": "fruits",
+    "receipt_aliases": [
+      "BLACKBERRIES",
+      "BLKBERRIES"
+    ],
+    "size": "18 oz",
+    "nutrition": {
+      "serving_size": "1 cup",
+      "calories": 62,
+      "protein_g": 2,
+      "carbs_g": 14,
+      "fat_g": 1,
+      "fiber_g": 8,
+      "sugar_g": 7,
+      "sodium_mg": 1
+    },
+    "shelf_life_days": 4,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "812121",
+    "upc": "000000094014",
+    "name": "Cantaloupe",
+    "brand": null,
+    "category": "fruits",
+    "receipt_aliases": [
+      "CANTALOUPE",
+      "CNTLOUPE"
+    ],
+    "size": "1 ct",
+    "nutrition": {
+      "serving_size": "1 cup cubed",
+      "calories": 54,
+      "protein_g": 1,
+      "carbs_g": 13,
+      "fat_g": 0,
+      "fiber_g": 1,
+      "sugar_g": 13,
+      "sodium_mg": 25
+    },
+    "shelf_life_days": 5,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "839306",
+    "upc": "000000094064",
+    "name": "Fresh Asparagus",
+    "brand": null,
+    "category": "vegetables",
+    "receipt_aliases": [
+      "ASPARAGUS",
+      "FRESH ASPRGUS"
+    ],
+    "size": "2.25 lb",
+    "nutrition": {
+      "serving_size": "5 spears",
+      "calories": 20,
+      "protein_g": 2,
+      "carbs_g": 4,
+      "fat_g": 0,
+      "fiber_g": 2,
+      "sugar_g": 1,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 5,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "653045",
+    "upc": "000000094016",
+    "name": "Fresh Cilantro Bunch",
+    "brand": null,
+    "category": "vegetables",
+    "receipt_aliases": [
+      "CILANTRO",
+      "CLNTRO BUNCH"
+    ],
+    "size": "3 ct",
+    "nutrition": {
+      "serving_size": "1/4 cup",
+      "calories": 1,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 1
+    },
+    "shelf_life_days": 7,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "728645",
+    "upc": "000000094052",
+    "name": "Kiwi Fruit",
+    "brand": null,
+    "category": "fruits",
+    "receipt_aliases": [
+      "KIWI FRUIT",
+      "KIWI"
+    ],
+    "size": "4 lb",
+    "nutrition": {
+      "serving_size": "2 medium",
+      "calories": 90,
+      "protein_g": 1,
+      "carbs_g": 22,
+      "fat_g": 1,
+      "fiber_g": 4,
+      "sugar_g": 13,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 7,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "452087",
+    "upc": "000000094089",
+    "name": "Organic Red Onions",
+    "brand": null,
+    "category": "vegetables",
+    "receipt_aliases": [
+      "ORG RED ONION",
+      "RED ONIONS ORG"
+    ],
+    "size": "3 lb",
+    "nutrition": {
+      "serving_size": "1 medium",
+      "calories": 44,
+      "protein_g": 1,
+      "carbs_g": 10,
+      "fat_g": 0,
+      "fiber_g": 2,
+      "sugar_g": 7,
+      "sodium_mg": 3
+    },
+    "shelf_life_days": 30,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "728669",
+    "upc": "096619728663",
+    "name": "Kirkland Signature Frozen Mango Chunks",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS FRZ MANGO",
+      "KS MANGO CHNK"
+    ],
+    "size": "4 lb",
+    "nutrition": {
+      "serving_size": "3/4 cup",
+      "calories": 90,
+      "protein_g": 1,
+      "carbs_g": 23,
+      "fat_g": 0,
+      "fiber_g": 2,
+      "sugar_g": 20,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen",
+    "image_url": ""
+  },
+  {
+    "item_number": "728693",
+    "upc": "096619728694",
+    "name": "Kirkland Signature Frozen Acai Blend",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS FRZ ACAI",
+      "KS ACAI BLEND"
+    ],
+    "size": "3 lb",
+    "nutrition": {
+      "serving_size": "1 pack (100g)",
+      "calories": 100,
+      "protein_g": 2,
+      "carbs_g": 12,
+      "fat_g": 6,
+      "fiber_g": 4,
+      "sugar_g": 4,
+      "sodium_mg": 5
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen",
+    "image_url": ""
+  },
+  {
+    "item_number": "839482",
+    "upc": "096619839486",
+    "name": "Kirkland Signature Frozen Cauliflower Rice",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS CAULI RICE",
+      "KS FRZ CFLWR RC"
+    ],
+    "size": "4 lb",
+    "nutrition": {
+      "serving_size": "3/4 cup (85g)",
+      "calories": 20,
+      "protein_g": 2,
+      "carbs_g": 3,
+      "fat_g": 0,
+      "fiber_g": 2,
+      "sugar_g": 1,
+      "sodium_mg": 15
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen",
+    "image_url": ""
+  },
+  {
+    "item_number": "839506",
+    "upc": "096619839509",
+    "name": "Kirkland Signature Frozen Sweet Potato Fries",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS SWT PT FRIES",
+      "KS SWEET P FRY"
+    ],
+    "size": "4 lb",
+    "nutrition": {
+      "serving_size": "3 oz (85g)",
+      "calories": 140,
+      "protein_g": 1,
+      "carbs_g": 22,
+      "fat_g": 5,
+      "fiber_g": 2,
+      "sugar_g": 4,
+      "sodium_mg": 200
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen",
+    "image_url": ""
+  },
+  {
+    "item_number": "592082",
+    "upc": "075496015115",
+    "name": "Ling Ling Chicken & Vegetable Potstickers",
+    "brand": "Ling Ling",
+    "category": "frozen",
+    "receipt_aliases": [
+      "LING LING POTSTK",
+      "LNGLNG CHKN POT"
+    ],
+    "size": "4.2 lb",
+    "nutrition": {
+      "serving_size": "7 potstickers",
+      "calories": 330,
+      "protein_g": 13,
+      "carbs_g": 46,
+      "fat_g": 10,
+      "fiber_g": 2,
+      "sugar_g": 3,
+      "sodium_mg": 630
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen",
+    "image_url": ""
+  },
+  {
+    "item_number": "592106",
+    "upc": "071007343104",
+    "name": "El Monterey Chicken & Cheese Taquitos",
+    "brand": "El Monterey",
+    "category": "frozen",
+    "receipt_aliases": [
+      "EL MONT TAQUITO",
+      "EL MONTEREY TQ"
+    ],
+    "size": "60 ct",
+    "nutrition": {
+      "serving_size": "3 taquitos",
+      "calories": 200,
+      "protein_g": 8,
+      "carbs_g": 24,
+      "fat_g": 8,
+      "fiber_g": 1,
+      "sugar_g": 1,
+      "sodium_mg": 440
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen",
+    "image_url": ""
+  },
+  {
+    "item_number": "520867",
+    "upc": "077567254535",
+    "name": "Nestle Drumstick Variety Pack",
+    "brand": "Nestle",
+    "category": "frozen",
+    "receipt_aliases": [
+      "DRUMSTICK VARPK",
+      "NESTLE DRUMSTK"
+    ],
+    "size": "16 ct",
+    "nutrition": {
+      "serving_size": "1 cone",
+      "calories": 290,
+      "protein_g": 4,
+      "carbs_g": 36,
+      "fat_g": 15,
+      "fiber_g": 1,
+      "sugar_g": 22,
+      "sodium_mg": 95
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen",
+    "image_url": ""
+  },
+  {
+    "item_number": "592130",
+    "upc": "073731570012",
+    "name": "InnovAsian Orange Chicken",
+    "brand": "InnovAsian",
+    "category": "frozen",
+    "receipt_aliases": [
+      "INNOVASN ORNGE",
+      "INNVSN ORG CHKN"
+    ],
+    "size": "4 lb",
+    "nutrition": {
+      "serving_size": "5 oz",
+      "calories": 300,
+      "protein_g": 14,
+      "carbs_g": 43,
+      "fat_g": 8,
+      "fiber_g": 1,
+      "sugar_g": 18,
+      "sodium_mg": 540
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen",
+    "image_url": ""
+  },
+  {
+    "item_number": "681072",
+    "upc": "096619681076",
+    "name": "Kirkland Signature Frozen Pepperoni Pizza",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS FRZ PEP PIZZ",
+      "KS PEPPERONI PZ"
+    ],
+    "size": "4 ct",
+    "nutrition": {
+      "serving_size": "1/4 pizza",
+      "calories": 370,
+      "protein_g": 17,
+      "carbs_g": 38,
+      "fat_g": 17,
+      "fiber_g": 2,
+      "sugar_g": 5,
+      "sodium_mg": 830
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen",
+    "image_url": ""
+  },
+  {
+    "item_number": "839530",
+    "upc": "096619839533",
+    "name": "Kirkland Signature Frozen Butternut Squash",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS FRZ BTNT SQ",
+      "KS BUTTRNT SQSH"
+    ],
+    "size": "4 lb",
+    "nutrition": {
+      "serving_size": "3/4 cup",
+      "calories": 40,
+      "protein_g": 1,
+      "carbs_g": 10,
+      "fat_g": 0,
+      "fiber_g": 2,
+      "sugar_g": 3,
+      "sodium_mg": 5
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen",
+    "image_url": ""
+  },
+  {
+    "item_number": "170599",
+    "upc": "096619170593",
+    "name": "Kirkland Signature Frozen Croissants",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS FRZ CROISSNT",
+      "KS FRZ CRSNT"
+    ],
+    "size": "12 ct",
+    "nutrition": {
+      "serving_size": "1 croissant",
+      "calories": 230,
+      "protein_g": 5,
+      "carbs_g": 24,
+      "fat_g": 13,
+      "fiber_g": 1,
+      "sugar_g": 4,
+      "sodium_mg": 230
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen",
+    "image_url": ""
+  },
+  {
+    "item_number": "592154",
+    "upc": "042272005109",
+    "name": "Marie Callender's Chicken Pot Pie",
+    "brand": "Marie Callender's",
+    "category": "frozen",
+    "receipt_aliases": [
+      "M CAL CHKN PIE",
+      "MARIE CALLNDR"
+    ],
+    "size": "4 ct",
+    "nutrition": {
+      "serving_size": "1 pie",
+      "calories": 410,
+      "protein_g": 10,
+      "carbs_g": 43,
+      "fat_g": 23,
+      "fiber_g": 3,
+      "sugar_g": 7,
+      "sodium_mg": 780
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen",
+    "image_url": ""
+  },
+  {
+    "item_number": "681096",
+    "upc": "070253001543",
+    "name": "Milton's Cauliflower Crust Pizza Roasted Vegetable",
+    "brand": "Milton's",
+    "category": "frozen",
+    "receipt_aliases": [
+      "MILTONS CAUL PZ",
+      "MILTN CLF PIZZA"
+    ],
+    "size": "2 ct",
+    "nutrition": {
+      "serving_size": "1/3 pizza",
+      "calories": 200,
+      "protein_g": 11,
+      "carbs_g": 19,
+      "fat_g": 9,
+      "fiber_g": 2,
+      "sugar_g": 3,
+      "sodium_mg": 500
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen",
+    "image_url": ""
+  },
+  {
+    "item_number": "592178",
+    "upc": "884912181114",
+    "name": "Bibigo Beef Bulgogi Mandu",
+    "brand": "Bibigo",
+    "category": "frozen",
+    "receipt_aliases": [
+      "BIBIGO BULGOGI",
+      "BIBIGO BF MANDU"
+    ],
+    "size": "3 lb",
+    "nutrition": {
+      "serving_size": "6 dumplings",
+      "calories": 280,
+      "protein_g": 10,
+      "carbs_g": 36,
+      "fat_g": 10,
+      "fiber_g": 1,
+      "sugar_g": 4,
+      "sodium_mg": 520
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen",
+    "image_url": ""
+  },
+  {
+    "item_number": "592202",
+    "upc": "041196041101",
+    "name": "Jimmy Dean Breakfast Sandwiches Sausage Egg & Cheese",
+    "brand": "Jimmy Dean",
+    "category": "frozen",
+    "receipt_aliases": [
+      "JIM DEAN BRKFST",
+      "J DEAN SAU EGG"
+    ],
+    "size": "12 ct",
+    "nutrition": {
+      "serving_size": "1 sandwich",
+      "calories": 290,
+      "protein_g": 15,
+      "carbs_g": 25,
+      "fat_g": 14,
+      "fiber_g": 1,
+      "sugar_g": 4,
+      "sodium_mg": 700
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen",
+    "image_url": ""
+  },
+  {
+    "item_number": "839554",
+    "upc": "096619839557",
+    "name": "Kirkland Signature Frozen Avocado Halves",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS FRZ AVOCADO",
+      "KS FRZ AVO HLV"
+    ],
+    "size": "2 lb",
+    "nutrition": {
+      "serving_size": "1/3 avocado (50g)",
+      "calories": 80,
+      "protein_g": 1,
+      "carbs_g": 4,
+      "fat_g": 7,
+      "fiber_g": 3,
+      "sugar_g": 0,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen",
+    "image_url": ""
+  },
+  {
+    "item_number": "728717",
+    "upc": "096619728717",
+    "name": "Kirkland Signature Frozen Pineapple Chunks",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS FRZ PINAPPLE",
+      "KS FRZ PNPL CHK"
+    ],
+    "size": "4 lb",
+    "nutrition": {
+      "serving_size": "3/4 cup",
+      "calories": 70,
+      "protein_g": 0,
+      "carbs_g": 18,
+      "fat_g": 0,
+      "fiber_g": 1,
+      "sugar_g": 14,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen",
+    "image_url": ""
+  },
+  {
+    "item_number": "482391",
+    "upc": "096619482395",
+    "name": "Kirkland Signature Organic Coconut Water",
+    "brand": "Kirkland Signature",
+    "category": "beverages",
+    "receipt_aliases": [
+      "KS ORG COCNT WTR",
+      "KS COCONUT WTR"
+    ],
+    "size": "9 x 33.8 oz",
+    "nutrition": {
+      "serving_size": "8 oz",
+      "calories": 45,
+      "protein_g": 0,
+      "carbs_g": 11,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 11,
+      "sodium_mg": 45
+    },
+    "shelf_life_days": 365,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "812461",
+    "upc": "012993101800",
+    "name": "LaCroix Sparkling Water Variety Pack",
+    "brand": "LaCroix",
+    "category": "beverages",
+    "receipt_aliases": [
+      "LACROIX VARIETY",
+      "LACROIX SPARK"
+    ],
+    "size": "24 ct",
+    "nutrition": {
+      "serving_size": "12 oz",
+      "calories": 0,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 365,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "520224",
+    "upc": "096619520228",
+    "name": "Kirkland Signature Cranberry Raspberry Juice Cocktail",
+    "brand": "Kirkland Signature",
+    "category": "beverages",
+    "receipt_aliases": [
+      "KS CRAN RASP JC",
+      "KS CRANRSP JUCE"
+    ],
+    "size": "2 x 96 oz",
+    "nutrition": {
+      "serving_size": "8 oz",
+      "calories": 110,
+      "protein_g": 0,
+      "carbs_g": 28,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 28,
+      "sodium_mg": 35
+    },
+    "shelf_life_days": 21,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "520248",
+    "upc": "611269920000",
+    "name": "Red Bull Energy Drink",
+    "brand": "Red Bull",
+    "category": "beverages",
+    "receipt_aliases": [
+      "RED BULL",
+      "REDBULL ENERGY"
+    ],
+    "size": "24 x 8.4 oz",
+    "nutrition": {
+      "serving_size": "1 can (8.4 oz)",
+      "calories": 110,
+      "protein_g": 0,
+      "carbs_g": 28,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 27,
+      "sodium_mg": 105
+    },
+    "shelf_life_days": 365,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "520272",
+    "upc": "070847811169",
+    "name": "Monster Energy Original",
+    "brand": "Monster",
+    "category": "beverages",
+    "receipt_aliases": [
+      "MONSTER ENERGY",
+      "MONSTER ORIG"
+    ],
+    "size": "24 x 16 oz",
+    "nutrition": {
+      "serving_size": "1 can (16 oz)",
+      "calories": 210,
+      "protein_g": 0,
+      "carbs_g": 54,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 54,
+      "sodium_mg": 370
+    },
+    "shelf_life_days": 365,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "482415",
+    "upc": "096619482418",
+    "name": "Kirkland Signature Almond Milk Vanilla Unsweetened",
+    "brand": "Kirkland Signature",
+    "category": "beverages",
+    "receipt_aliases": [
+      "KS ALMD MLK VAN",
+      "KS VAN ALM MILK"
+    ],
+    "size": "6 x 32 oz",
+    "nutrition": {
+      "serving_size": "1 cup",
+      "calories": 30,
+      "protein_g": 1,
+      "carbs_g": 1,
+      "fat_g": 2.5,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 170
+    },
+    "shelf_life_days": 180,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "610693",
+    "upc": "096619610697",
+    "name": "Kirkland Signature Kombucha Organic Ginger Lemon",
+    "brand": "Kirkland Signature",
+    "category": "beverages",
+    "receipt_aliases": [
+      "KS KOMBUCHA",
+      "KS KMBUCHA GNG"
+    ],
+    "size": "8 x 16 oz",
+    "nutrition": {
+      "serving_size": "1 bottle",
+      "calories": 45,
+      "protein_g": 0,
+      "carbs_g": 10,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 8,
+      "sodium_mg": 10
+    },
+    "shelf_life_days": 60,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "520296",
+    "upc": "048500003732",
+    "name": "Simply Orange Juice with Calcium & Vitamin D",
+    "brand": "Simply Orange",
+    "category": "beverages",
+    "receipt_aliases": [
+      "SIMPLY ORANGE",
+      "SIMPLY OJ CALC"
+    ],
+    "size": "2 x 89 oz",
+    "nutrition": {
+      "serving_size": "8 oz",
+      "calories": 110,
+      "protein_g": 2,
+      "carbs_g": 26,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 23,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 14,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "520320",
+    "upc": "096619520327",
+    "name": "Kirkland Signature Iced Tea",
+    "brand": "Kirkland Signature",
+    "category": "beverages",
+    "receipt_aliases": [
+      "KS ICED TEA",
+      "KS ICE TEA"
+    ],
+    "size": "12 x 16.9 oz",
+    "nutrition": {
+      "serving_size": "1 bottle",
+      "calories": 120,
+      "protein_g": 0,
+      "carbs_g": 31,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 31,
+      "sodium_mg": 10
+    },
+    "shelf_life_days": 180,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "473925",
+    "upc": "041508800228",
+    "name": "Topo Chico Mineral Water",
+    "brand": "Topo Chico",
+    "category": "beverages",
+    "receipt_aliases": [
+      "TOPO CHICO",
+      "TOPO MINERAL"
+    ],
+    "size": "12 x 12 oz",
+    "nutrition": {
+      "serving_size": "12 oz",
+      "calories": 0,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 26
+    },
+    "shelf_life_days": 365,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "520344",
+    "upc": "096619520341",
+    "name": "Kirkland Signature Organic Green Juice",
+    "brand": "Kirkland Signature",
+    "category": "beverages",
+    "receipt_aliases": [
+      "KS ORG GRN JUCE",
+      "KS GREEN JUICE"
+    ],
+    "size": "6 x 16.9 oz",
+    "nutrition": {
+      "serving_size": "1 bottle",
+      "calories": 110,
+      "protein_g": 2,
+      "carbs_g": 24,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 20,
+      "sodium_mg": 100
+    },
+    "shelf_life_days": 30,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "312210",
+    "upc": "096619312214",
+    "name": "Kirkland Signature Peanut Butter Filled Pretzels",
+    "brand": "Kirkland Signature",
+    "category": "snacks",
+    "receipt_aliases": [
+      "KS PB PRETZEL",
+      "KS PNT BTR PRTZ"
+    ],
+    "size": "55 oz",
+    "nutrition": {
+      "serving_size": "10 pretzels (30g)",
+      "calories": 140,
+      "protein_g": 4,
+      "carbs_g": 18,
+      "fat_g": 5,
+      "fiber_g": 1,
+      "sugar_g": 2,
+      "sodium_mg": 260
+    },
+    "shelf_life_days": 120,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "312234",
+    "upc": "096619312238",
+    "name": "Kirkland Signature Dark Chocolate Almonds",
+    "brand": "Kirkland Signature",
+    "category": "snacks",
+    "receipt_aliases": [
+      "KS DK CHOC ALMD",
+      "KS DRK CHC ALMD"
+    ],
+    "size": "32 oz",
+    "nutrition": {
+      "serving_size": "11 pieces (40g)",
+      "calories": 210,
+      "protein_g": 4,
+      "carbs_g": 18,
+      "fat_g": 14,
+      "fiber_g": 3,
+      "sugar_g": 13,
+      "sodium_mg": 5
+    },
+    "shelf_life_days": 180,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "312258",
+    "upc": "096619312252",
+    "name": "Kirkland Signature Cashew Clusters",
+    "brand": "Kirkland Signature",
+    "category": "snacks",
+    "receipt_aliases": [
+      "KS CASHEW CLSTR",
+      "KS CSH CLUSTERS"
+    ],
+    "size": "32 oz",
+    "nutrition": {
+      "serving_size": "1/4 cup (30g)",
+      "calories": 160,
+      "protein_g": 3,
+      "carbs_g": 15,
+      "fat_g": 10,
+      "fiber_g": 1,
+      "sugar_g": 9,
+      "sodium_mg": 60
+    },
+    "shelf_life_days": 180,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "395185",
+    "upc": "030100141068",
+    "name": "Welch's Fruit Snacks Mixed Fruit",
+    "brand": "Welch's",
+    "category": "snacks",
+    "receipt_aliases": [
+      "WELCHS FRT SNCK",
+      "WELCHS MXD FRUT"
+    ],
+    "size": "80 ct",
+    "nutrition": {
+      "serving_size": "1 pouch (25.5g)",
+      "calories": 80,
+      "protein_g": 0,
+      "carbs_g": 20,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 12,
+      "sodium_mg": 15
+    },
+    "shelf_life_days": 365,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "395209",
+    "upc": "044000032135",
+    "name": "Ritz Crackers Original",
+    "brand": "Ritz",
+    "category": "snacks",
+    "receipt_aliases": [
+      "RITZ CRACKERS",
+      "RITZ ORIGINAL"
+    ],
+    "size": "61.6 oz",
+    "nutrition": {
+      "serving_size": "5 crackers (16g)",
+      "calories": 80,
+      "protein_g": 1,
+      "carbs_g": 10,
+      "fat_g": 4,
+      "fiber_g": 0,
+      "sugar_g": 2,
+      "sodium_mg": 105
+    },
+    "shelf_life_days": 180,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "312282",
+    "upc": "096619312283",
+    "name": "Kirkland Signature Microwave Popcorn",
+    "brand": "Kirkland Signature",
+    "category": "snacks",
+    "receipt_aliases": [
+      "KS MCWV POPCORN",
+      "KS POPCORN MCW"
+    ],
+    "size": "44 ct",
+    "nutrition": {
+      "serving_size": "4 cups popped",
+      "calories": 170,
+      "protein_g": 3,
+      "carbs_g": 17,
+      "fat_g": 11,
+      "fiber_g": 3,
+      "sugar_g": 0,
+      "sodium_mg": 290
+    },
+    "shelf_life_days": 180,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "891071",
+    "upc": "602652176661",
+    "name": "KIND Bars Dark Chocolate Nuts & Sea Salt",
+    "brand": "KIND",
+    "category": "snacks",
+    "receipt_aliases": [
+      "KIND BAR DK CHC",
+      "KIND DK CHOC NS"
+    ],
+    "size": "12 ct",
+    "nutrition": {
+      "serving_size": "1 bar (40g)",
+      "calories": 200,
+      "protein_g": 6,
+      "carbs_g": 16,
+      "fat_g": 15,
+      "fiber_g": 7,
+      "sugar_g": 5,
+      "sodium_mg": 125
+    },
+    "shelf_life_days": 365,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "312306",
+    "upc": "096619312306",
+    "name": "Kirkland Signature Seaweed Snacks",
+    "brand": "Kirkland Signature",
+    "category": "snacks",
+    "receipt_aliases": [
+      "KS SEAWEED SNCK",
+      "KS SWEED SNACK"
+    ],
+    "size": "10 x 0.6 oz",
+    "nutrition": {
+      "serving_size": "1 pack (17g)",
+      "calories": 60,
+      "protein_g": 2,
+      "carbs_g": 2,
+      "fat_g": 5,
+      "fiber_g": 1,
+      "sugar_g": 0,
+      "sodium_mg": 160
+    },
+    "shelf_life_days": 365,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "395233",
+    "upc": "028400097123",
+    "name": "Stacy's Simply Naked Pita Chips",
+    "brand": "Stacy's",
+    "category": "snacks",
+    "receipt_aliases": [
+      "STACY PITA CHIP",
+      "STACYS NAKED PT"
+    ],
+    "size": "28 oz",
+    "nutrition": {
+      "serving_size": "9 chips (28g)",
+      "calories": 130,
+      "protein_g": 3,
+      "carbs_g": 19,
+      "fat_g": 5,
+      "fiber_g": 1,
+      "sugar_g": 0,
+      "sodium_mg": 270
+    },
+    "shelf_life_days": 120,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "312330",
+    "upc": "096619312337",
+    "name": "Kirkland Signature Macadamia Nut Clusters",
+    "brand": "Kirkland Signature",
+    "category": "snacks",
+    "receipt_aliases": [
+      "KS MAC NUT CLST",
+      "KS MACDM CLSTR"
+    ],
+    "size": "32 oz",
+    "nutrition": {
+      "serving_size": "1/4 cup (30g)",
+      "calories": 170,
+      "protein_g": 2,
+      "carbs_g": 14,
+      "fat_g": 12,
+      "fiber_g": 1,
+      "sugar_g": 10,
+      "sodium_mg": 25
+    },
+    "shelf_life_days": 180,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "458311",
+    "upc": "857040006055",
+    "name": "Chomps Original Beef Sticks",
+    "brand": "Chomps",
+    "category": "snacks",
+    "receipt_aliases": [
+      "CHOMPS BEEF STK",
+      "CHOMPS ORIG BF"
+    ],
+    "size": "10 ct",
+    "nutrition": {
+      "serving_size": "1 stick (30g)",
+      "calories": 90,
+      "protein_g": 10,
+      "carbs_g": 1,
+      "fat_g": 5,
+      "fiber_g": 0,
+      "sugar_g": 1,
+      "sodium_mg": 370
+    },
+    "shelf_life_days": 365,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "312354",
+    "upc": "096619312368",
+    "name": "Kirkland Signature Chocolate Covered Raisins",
+    "brand": "Kirkland Signature",
+    "category": "snacks",
+    "receipt_aliases": [
+      "KS CHOC RAISINS",
+      "KS CHC COV RAIS"
+    ],
+    "size": "3.4 lb",
+    "nutrition": {
+      "serving_size": "1/4 cup (40g)",
+      "calories": 180,
+      "protein_g": 2,
+      "carbs_g": 28,
+      "fat_g": 7,
+      "fiber_g": 2,
+      "sugar_g": 23,
+      "sodium_mg": 10
+    },
+    "shelf_life_days": 180,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "430924",
+    "upc": "051000012654",
+    "name": "Campbell's Cream of Mushroom Soup",
+    "brand": "Campbell's",
+    "category": "condiments",
+    "receipt_aliases": [
+      "CAMPBELL CRM MSH",
+      "CAMPBL MSH SOUP"
+    ],
+    "size": "6 ct",
+    "nutrition": {
+      "serving_size": "1/2 cup",
+      "calories": 100,
+      "protein_g": 1,
+      "carbs_g": 8,
+      "fat_g": 7,
+      "fiber_g": 0,
+      "sugar_g": 1,
+      "sodium_mg": 870
+    },
+    "shelf_life_days": 730,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "430948",
+    "upc": "096619430942",
+    "name": "Kirkland Signature Organic Vegetable Broth",
+    "brand": "Kirkland Signature",
+    "category": "condiments",
+    "receipt_aliases": [
+      "KS ORG VEG BRTH",
+      "KS VEG BROTH"
+    ],
+    "size": "6 x 32 oz",
+    "nutrition": {
+      "serving_size": "1 cup",
+      "calories": 15,
+      "protein_g": 0,
+      "carbs_g": 3,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 2,
+      "sodium_mg": 530
+    },
+    "shelf_life_days": 365,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "430972",
+    "upc": "096619430966",
+    "name": "Kirkland Signature Organic Lentils",
+    "brand": "Kirkland Signature",
+    "category": "grains",
+    "receipt_aliases": [
+      "KS ORG LENTILS",
+      "KS LENTILS ORG"
+    ],
+    "size": "8 x 15 oz",
+    "nutrition": {
+      "serving_size": "1/2 cup",
+      "calories": 120,
+      "protein_g": 9,
+      "carbs_g": 20,
+      "fat_g": 0,
+      "fiber_g": 7,
+      "sugar_g": 1,
+      "sodium_mg": 140
+    },
+    "shelf_life_days": 730,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "430996",
+    "upc": "096619430997",
+    "name": "Kirkland Signature Organic Pinto Beans",
+    "brand": "Kirkland Signature",
+    "category": "grains",
+    "receipt_aliases": [
+      "KS ORG PINTO BN",
+      "KS PINTO BEANS"
+    ],
+    "size": "8 x 15 oz",
+    "nutrition": {
+      "serving_size": "1/2 cup",
+      "calories": 110,
+      "protein_g": 7,
+      "carbs_g": 20,
+      "fat_g": 0,
+      "fiber_g": 6,
+      "sugar_g": 1,
+      "sodium_mg": 140
+    },
+    "shelf_life_days": 730,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "312378",
+    "upc": "096619312382",
+    "name": "Kirkland Signature Walnuts",
+    "brand": "Kirkland Signature",
+    "category": "snacks",
+    "receipt_aliases": [
+      "KS WALNUTS",
+      "KS WLNTS"
+    ],
+    "size": "3 lb",
+    "nutrition": {
+      "serving_size": "1/4 cup (30g)",
+      "calories": 200,
+      "protein_g": 5,
+      "carbs_g": 4,
+      "fat_g": 20,
+      "fiber_g": 2,
+      "sugar_g": 1,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 180,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "312402",
+    "upc": "096619312405",
+    "name": "Kirkland Signature Pine Nuts",
+    "brand": "Kirkland Signature",
+    "category": "snacks",
+    "receipt_aliases": [
+      "KS PINE NUTS",
+      "KS PINE NTS"
+    ],
+    "size": "1.5 lb",
+    "nutrition": {
+      "serving_size": "1/4 cup (30g)",
+      "calories": 190,
+      "protein_g": 4,
+      "carbs_g": 4,
+      "fat_g": 19,
+      "fiber_g": 1,
+      "sugar_g": 1,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 180,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "430044",
+    "upc": "013562000043",
+    "name": "Annie's Organic Shells & White Cheddar Macaroni",
+    "brand": "Annie's",
+    "category": "grains",
+    "receipt_aliases": [
+      "ANNIES MAC CHS",
+      "ANNIES ORG MAC"
+    ],
+    "size": "12 ct",
+    "nutrition": {
+      "serving_size": "1 cup prepared",
+      "calories": 270,
+      "protein_g": 11,
+      "carbs_g": 41,
+      "fat_g": 6,
+      "fiber_g": 1,
+      "sugar_g": 5,
+      "sodium_mg": 580
+    },
+    "shelf_life_days": 365,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "430020",
+    "upc": "096619430027",
+    "name": "Kirkland Signature Organic Chicken Stock",
+    "brand": "Kirkland Signature",
+    "category": "condiments",
+    "receipt_aliases": [
+      "KS ORG CHKN STK",
+      "KS CHICKEN STCK"
+    ],
+    "size": "6 x 32 oz",
+    "nutrition": {
+      "serving_size": "1 cup",
+      "calories": 20,
+      "protein_g": 4,
+      "carbs_g": 1,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 530
+    },
+    "shelf_life_days": 365,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "312426",
+    "upc": "096619312429",
+    "name": "Kirkland Signature Dried Cranberries",
+    "brand": "Kirkland Signature",
+    "category": "snacks",
+    "receipt_aliases": [
+      "KS DRID CRANBRR",
+      "KS DRD CRANBY"
+    ],
+    "size": "64 oz",
+    "nutrition": {
+      "serving_size": "1/4 cup (40g)",
+      "calories": 130,
+      "protein_g": 0,
+      "carbs_g": 33,
+      "fat_g": 0,
+      "fiber_g": 2,
+      "sugar_g": 29,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 365,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "430068",
+    "upc": "041570054635",
+    "name": "Blue Diamond Almond Flour Blanched",
+    "brand": "Blue Diamond",
+    "category": "grains",
+    "receipt_aliases": [
+      "BLUE DIMD ALM F",
+      "BLU DMND ALMD F"
+    ],
+    "size": "3 lb",
+    "nutrition": {
+      "serving_size": "1/4 cup (28g)",
+      "calories": 170,
+      "protein_g": 6,
+      "carbs_g": 5,
+      "fat_g": 15,
+      "fiber_g": 3,
+      "sugar_g": 1,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 365,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "430092",
+    "upc": "096619430096",
+    "name": "Kirkland Signature Organic Tomato Sauce",
+    "brand": "Kirkland Signature",
+    "category": "condiments",
+    "receipt_aliases": [
+      "KS ORG TOM SAUC",
+      "KS TOMATO SAUCE"
+    ],
+    "size": "6 x 15 oz",
+    "nutrition": {
+      "serving_size": "1/4 cup",
+      "calories": 20,
+      "protein_g": 1,
+      "carbs_g": 4,
+      "fat_g": 0,
+      "fiber_g": 1,
+      "sugar_g": 2,
+      "sodium_mg": 280
+    },
+    "shelf_life_days": 730,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "312450",
+    "upc": "096619312443",
+    "name": "Kirkland Signature Golden Raisins",
+    "brand": "Kirkland Signature",
+    "category": "snacks",
+    "receipt_aliases": [
+      "KS GOLD RAISINS",
+      "KS GLDN RAISINS"
+    ],
+    "size": "3 lb",
+    "nutrition": {
+      "serving_size": "1/4 cup (40g)",
+      "calories": 130,
+      "protein_g": 1,
+      "carbs_g": 31,
+      "fat_g": 0,
+      "fiber_g": 2,
+      "sugar_g": 25,
+      "sodium_mg": 10
+    },
+    "shelf_life_days": 365,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "430116",
+    "upc": "096619430119",
+    "name": "Kirkland Signature Organic Pumpkin Puree",
+    "brand": "Kirkland Signature",
+    "category": "condiments",
+    "receipt_aliases": [
+      "KS ORG PUMPKIN",
+      "KS PMPKN PUREE"
+    ],
+    "size": "6 x 15 oz",
+    "nutrition": {
+      "serving_size": "1/2 cup",
+      "calories": 40,
+      "protein_g": 1,
+      "carbs_g": 10,
+      "fat_g": 0,
+      "fiber_g": 4,
+      "sugar_g": 4,
+      "sodium_mg": 5
+    },
+    "shelf_life_days": 730,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "430140",
+    "upc": "096619430140",
+    "name": "Kirkland Signature Granulated Garlic",
+    "brand": "Kirkland Signature",
+    "category": "condiments",
+    "receipt_aliases": [
+      "KS GRAN GARLIC",
+      "KS GARLIC GRAN"
+    ],
+    "size": "18 oz",
+    "nutrition": {
+      "serving_size": "1/4 tsp",
+      "calories": 5,
+      "protein_g": 0,
+      "carbs_g": 1,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 730,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "430164",
+    "upc": "096619430164",
+    "name": "Kirkland Signature Ground Saigon Cinnamon",
+    "brand": "Kirkland Signature",
+    "category": "condiments",
+    "receipt_aliases": [
+      "KS CINNAMON",
+      "KS SAIGON CINN"
+    ],
+    "size": "10.7 oz",
+    "nutrition": {
+      "serving_size": "1 tsp",
+      "calories": 6,
+      "protein_g": 0,
+      "carbs_g": 2,
+      "fat_g": 0,
+      "fiber_g": 1,
+      "sugar_g": 0,
+      "sodium_mg": 0
+    },
+    "shelf_life_days": 730,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "430188",
+    "upc": "089307000270",
+    "name": "Sriracha Hot Chili Sauce",
+    "brand": "Huy Fong",
+    "category": "condiments",
+    "receipt_aliases": [
+      "SRIRACHA SAUCE",
+      "HUY FONG SRCH"
+    ],
+    "size": "28 oz",
+    "nutrition": {
+      "serving_size": "1 tsp",
+      "calories": 5,
+      "protein_g": 0,
+      "carbs_g": 1,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 1,
+      "sodium_mg": 100
+    },
+    "shelf_life_days": 730,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "430212",
+    "upc": "096619430218",
+    "name": "Kirkland Signature Organic Salsa Medium",
+    "brand": "Kirkland Signature",
+    "category": "condiments",
+    "receipt_aliases": [
+      "KS ORG SALSA",
+      "KS SALSA MED"
+    ],
+    "size": "2 x 38 oz",
+    "nutrition": {
+      "serving_size": "2 tbsp",
+      "calories": 10,
+      "protein_g": 0,
+      "carbs_g": 2,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 1,
+      "sodium_mg": 150
+    },
+    "shelf_life_days": 365,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "430236",
+    "upc": "041500000312",
+    "name": "Frank's RedHot Original Cayenne Pepper Sauce",
+    "brand": "Frank's RedHot",
+    "category": "condiments",
+    "receipt_aliases": [
+      "FRANKS REDHOT",
+      "FRANKS RED HOT"
+    ],
+    "size": "25 oz",
+    "nutrition": {
+      "serving_size": "1 tsp",
+      "calories": 0,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 190
+    },
+    "shelf_life_days": 730,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "430260",
+    "upc": "096619430263",
+    "name": "Kirkland Signature Pesto Genovese",
+    "brand": "Kirkland Signature",
+    "category": "condiments",
+    "receipt_aliases": [
+      "KS PESTO",
+      "KS PESTO GENOV"
+    ],
+    "size": "22 oz",
+    "nutrition": {
+      "serving_size": "2 tbsp",
+      "calories": 130,
+      "protein_g": 3,
+      "carbs_g": 2,
+      "fat_g": 12,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 350
+    },
+    "shelf_life_days": 14,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "430284",
+    "upc": "054200044608",
+    "name": "A1 Original Steak Sauce",
+    "brand": "A1",
+    "category": "condiments",
+    "receipt_aliases": [
+      "A1 STEAK SAUCE",
+      "A1 ORIGINAL"
+    ],
+    "size": "2 x 15 oz",
+    "nutrition": {
+      "serving_size": "1 tbsp",
+      "calories": 15,
+      "protein_g": 0,
+      "carbs_g": 3,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 2,
+      "sodium_mg": 280
+    },
+    "shelf_life_days": 730,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "430308",
+    "upc": "011110008831",
+    "name": "Tabasco Original Red Pepper Sauce",
+    "brand": "Tabasco",
+    "category": "condiments",
+    "receipt_aliases": [
+      "TABASCO ORIG",
+      "TABASCO RED PEP"
+    ],
+    "size": "12 oz",
+    "nutrition": {
+      "serving_size": "1 tsp",
+      "calories": 0,
+      "protein_g": 0,
+      "carbs_g": 0,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 0,
+      "sodium_mg": 35
+    },
+    "shelf_life_days": 1825,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "430332",
+    "upc": "096619430331",
+    "name": "Kirkland Signature Organic BBQ Sauce",
+    "brand": "Kirkland Signature",
+    "category": "condiments",
+    "receipt_aliases": [
+      "KS ORG BBQ SAUC",
+      "KS BBQ SAUCE"
+    ],
+    "size": "2 x 40 oz",
+    "nutrition": {
+      "serving_size": "2 tbsp",
+      "calories": 50,
+      "protein_g": 0,
+      "carbs_g": 12,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 10,
+      "sodium_mg": 310
+    },
+    "shelf_life_days": 365,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "430356",
+    "upc": "096619430355",
+    "name": "Kirkland Signature Organic Vinaigrette Dressing",
+    "brand": "Kirkland Signature",
+    "category": "condiments",
+    "receipt_aliases": [
+      "KS ORG VNGRETT",
+      "KS VINAIGRETTE"
+    ],
+    "size": "2 x 24 oz",
+    "nutrition": {
+      "serving_size": "2 tbsp",
+      "calories": 70,
+      "protein_g": 0,
+      "carbs_g": 2,
+      "fat_g": 7,
+      "fiber_g": 0,
+      "sugar_g": 1,
+      "sodium_mg": 160
+    },
+    "shelf_life_days": 180,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "170623",
+    "upc": "096619170623",
+    "name": "Kirkland Signature Apple Pie",
+    "brand": "Kirkland Signature",
+    "category": "grains",
+    "receipt_aliases": [
+      "KS APPLE PIE",
+      "KS APL PIE"
+    ],
+    "size": "12 inch",
+    "nutrition": {
+      "serving_size": "1/8 pie",
+      "calories": 340,
+      "protein_g": 3,
+      "carbs_g": 53,
+      "fat_g": 13,
+      "fiber_g": 2,
+      "sugar_g": 27,
+      "sodium_mg": 290
+    },
+    "shelf_life_days": 5,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "170647",
+    "upc": "096619170647",
+    "name": "Kirkland Signature Pumpkin Pie",
+    "brand": "Kirkland Signature",
+    "category": "grains",
+    "receipt_aliases": [
+      "KS PUMPKIN PIE",
+      "KS PMPKN PIE"
+    ],
+    "size": "12 inch",
+    "nutrition": {
+      "serving_size": "1/8 pie",
+      "calories": 280,
+      "protein_g": 6,
+      "carbs_g": 42,
+      "fat_g": 10,
+      "fiber_g": 2,
+      "sugar_g": 24,
+      "sodium_mg": 350
+    },
+    "shelf_life_days": 5,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "170671",
+    "upc": "096619170671",
+    "name": "Kirkland Signature Chocolate Cake",
+    "brand": "Kirkland Signature",
+    "category": "grains",
+    "receipt_aliases": [
+      "KS CHOC CAKE",
+      "KS CHOCOLATE CK"
+    ],
+    "size": "1 ct",
+    "nutrition": {
+      "serving_size": "1/12 cake",
+      "calories": 420,
+      "protein_g": 5,
+      "carbs_g": 52,
+      "fat_g": 22,
+      "fiber_g": 2,
+      "sugar_g": 39,
+      "sodium_mg": 380
+    },
+    "shelf_life_days": 5,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "170695",
+    "upc": "096619170695",
+    "name": "Kirkland Signature Cinnamon Pull-Apart",
+    "brand": "Kirkland Signature",
+    "category": "grains",
+    "receipt_aliases": [
+      "KS CINNAMON PLA",
+      "KS CIN PULLPART"
+    ],
+    "size": "12 ct",
+    "nutrition": {
+      "serving_size": "1 roll",
+      "calories": 290,
+      "protein_g": 5,
+      "carbs_g": 42,
+      "fat_g": 12,
+      "fiber_g": 1,
+      "sugar_g": 18,
+      "sodium_mg": 310
+    },
+    "shelf_life_days": 4,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "170719",
+    "upc": "096619170718",
+    "name": "Kirkland Signature Baguette",
+    "brand": "Kirkland Signature",
+    "category": "grains",
+    "receipt_aliases": [
+      "KS BAGUETTE",
+      "KS FRENCH BAGUT"
+    ],
+    "size": "2 ct",
+    "nutrition": {
+      "serving_size": "2 oz",
+      "calories": 150,
+      "protein_g": 5,
+      "carbs_g": 29,
+      "fat_g": 1,
+      "fiber_g": 1,
+      "sugar_g": 1,
+      "sodium_mg": 330
+    },
+    "shelf_life_days": 3,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "170743",
+    "upc": "096619170749",
+    "name": "Kirkland Signature Brioche Buns",
+    "brand": "Kirkland Signature",
+    "category": "grains",
+    "receipt_aliases": [
+      "KS BRIOCHE BUNS",
+      "KS BRIOCHE"
+    ],
+    "size": "12 ct",
+    "nutrition": {
+      "serving_size": "1 bun",
+      "calories": 190,
+      "protein_g": 5,
+      "carbs_g": 28,
+      "fat_g": 7,
+      "fiber_g": 1,
+      "sugar_g": 6,
+      "sodium_mg": 220
+    },
+    "shelf_life_days": 5,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "627308",
+    "upc": "013764012820",
+    "name": "Dave's Killer Bread Good Seed Thin-Sliced",
+    "brand": "Dave's Killer Bread",
+    "category": "grains",
+    "receipt_aliases": [
+      "DAVES GOOD SEED",
+      "DKB THIN SLICED"
+    ],
+    "size": "2 x 20.5 oz",
+    "nutrition": {
+      "serving_size": "1 slice",
+      "calories": 60,
+      "protein_g": 3,
+      "carbs_g": 12,
+      "fat_g": 1,
+      "fiber_g": 2,
+      "sugar_g": 2,
+      "sodium_mg": 105
+    },
+    "shelf_life_days": 14,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "430564A",
+    "upc": "096619430560",
+    "name": "Kirkland Signature Organic Granola",
+    "brand": "Kirkland Signature",
+    "category": "grains",
+    "receipt_aliases": [
+      "KS ORG GRANOLA",
+      "KS GRANOLA ORG"
+    ],
+    "size": "35 oz",
+    "nutrition": {
+      "serving_size": "2/3 cup (55g)",
+      "calories": 250,
+      "protein_g": 6,
+      "carbs_g": 38,
+      "fat_g": 9,
+      "fiber_g": 3,
+      "sugar_g": 12,
+      "sodium_mg": 35
+    },
+    "shelf_life_days": 180,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "430517",
+    "upc": "016000275287",
+    "name": "General Mills Honey Nut Cheerios",
+    "brand": "General Mills",
+    "category": "grains",
+    "receipt_aliases": [
+      "HNY NT CHEERIOS",
+      "HONEY NUT CHEER"
+    ],
+    "size": "2 x 27.5 oz",
+    "nutrition": {
+      "serving_size": "3/4 cup (28g)",
+      "calories": 110,
+      "protein_g": 2,
+      "carbs_g": 22,
+      "fat_g": 1.5,
+      "fiber_g": 2,
+      "sugar_g": 9,
+      "sodium_mg": 180
+    },
+    "shelf_life_days": 365,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "430541",
+    "upc": "884912129277",
+    "name": "Kodiak Cakes Power Cakes Buttermilk Flapjack Mix",
+    "brand": "Kodiak Cakes",
+    "category": "grains",
+    "receipt_aliases": [
+      "KODIAK PANCAKE",
+      "KODIAK PWR CAKE"
+    ],
+    "size": "4.5 lb",
+    "nutrition": {
+      "serving_size": "1/2 cup mix (53g)",
+      "calories": 190,
+      "protein_g": 14,
+      "carbs_g": 30,
+      "fat_g": 2,
+      "fiber_g": 5,
+      "sugar_g": 3,
+      "sodium_mg": 350
+    },
+    "shelf_life_days": 365,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "430565",
+    "upc": "030000572450",
+    "name": "Quaker Instant Oatmeal Variety Pack",
+    "brand": "Quaker",
+    "category": "grains",
+    "receipt_aliases": [
+      "QUAKER INST OAT",
+      "QUAKER VARIETY"
+    ],
+    "size": "52 ct",
+    "nutrition": {
+      "serving_size": "1 packet (43g)",
+      "calories": 160,
+      "protein_g": 4,
+      "carbs_g": 32,
+      "fat_g": 2,
+      "fiber_g": 3,
+      "sugar_g": 12,
+      "sodium_mg": 240
+    },
+    "shelf_life_days": 365,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "430589",
+    "upc": "018894300311",
+    "name": "Nature's Path Organic Love Crunch Granola",
+    "brand": "Nature's Path",
+    "category": "grains",
+    "receipt_aliases": [
+      "NATPATH GRANOLA",
+      "LOVE CRUNCH GRN"
+    ],
+    "size": "2 x 26.4 oz",
+    "nutrition": {
+      "serving_size": "3/4 cup (55g)",
+      "calories": 260,
+      "protein_g": 5,
+      "carbs_g": 39,
+      "fat_g": 10,
+      "fiber_g": 3,
+      "sugar_g": 16,
+      "sodium_mg": 95
+    },
+    "shelf_life_days": 365,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "430613",
+    "upc": "038000001130",
+    "name": "Kellogg's Frosted Flakes",
+    "brand": "Kellogg's",
+    "category": "grains",
+    "receipt_aliases": [
+      "FROSTED FLAKES",
+      "KLLGS FRST FLKS"
+    ],
+    "size": "2 x 30.1 oz",
+    "nutrition": {
+      "serving_size": "3/4 cup (29g)",
+      "calories": 110,
+      "protein_g": 1,
+      "carbs_g": 27,
+      "fat_g": 0,
+      "fiber_g": 0,
+      "sugar_g": 12,
+      "sodium_mg": 150
+    },
+    "shelf_life_days": 365,
+    "storage": "shelf-stable",
+    "image_url": ""
+  },
+  {
+    "item_number": "375228",
+    "upc": "096619375222",
+    "name": "Kirkland Signature Street Tacos Chicken",
+    "brand": "Kirkland Signature",
+    "category": "meat",
+    "receipt_aliases": [
+      "KS STREET TACOS",
+      "KS STRT TACO CK"
+    ],
+    "size": "12 ct",
+    "nutrition": {
+      "serving_size": "3 tacos",
+      "calories": 380,
+      "protein_g": 24,
+      "carbs_g": 32,
+      "fat_g": 16,
+      "fiber_g": 3,
+      "sugar_g": 3,
+      "sodium_mg": 680
+    },
+    "shelf_life_days": 3,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "375252",
+    "upc": "096619375246",
+    "name": "Kirkland Signature Mac and Cheese",
+    "brand": "Kirkland Signature",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KS MAC N CHEESE",
+      "KS MAC CHEESE"
+    ],
+    "size": "3 lb",
+    "nutrition": {
+      "serving_size": "1 cup",
+      "calories": 350,
+      "protein_g": 14,
+      "carbs_g": 35,
+      "fat_g": 17,
+      "fiber_g": 1,
+      "sugar_g": 3,
+      "sodium_mg": 650
+    },
+    "shelf_life_days": 4,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "375276",
+    "upc": "096619375277",
+    "name": "Kirkland Signature Rotisserie Chicken Salad",
+    "brand": "Kirkland Signature",
+    "category": "meat",
+    "receipt_aliases": [
+      "KS ROTS CK SLAD",
+      "KS CHKN SALAD"
+    ],
+    "size": "2 lb",
+    "nutrition": {
+      "serving_size": "1/2 cup",
+      "calories": 220,
+      "protein_g": 16,
+      "carbs_g": 3,
+      "fat_g": 16,
+      "fiber_g": 0,
+      "sugar_g": 2,
+      "sodium_mg": 420
+    },
+    "shelf_life_days": 4,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "375300",
+    "upc": "096619375307",
+    "name": "Kirkland Signature Quinoa Salad",
+    "brand": "Kirkland Signature",
+    "category": "grains",
+    "receipt_aliases": [
+      "KS QUINOA SALAD",
+      "KS QUINOA SLD"
+    ],
+    "size": "2 lb",
+    "nutrition": {
+      "serving_size": "3/4 cup",
+      "calories": 180,
+      "protein_g": 5,
+      "carbs_g": 22,
+      "fat_g": 8,
+      "fiber_g": 3,
+      "sugar_g": 2,
+      "sodium_mg": 350
+    },
+    "shelf_life_days": 4,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "375324",
+    "upc": "096619375321",
+    "name": "Kirkland Signature Loaded Baked Potato Soup",
+    "brand": "Kirkland Signature",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KS POTATO SOUP",
+      "KS BAKED PT SOP"
+    ],
+    "size": "2 x 24 oz",
+    "nutrition": {
+      "serving_size": "1 cup",
+      "calories": 280,
+      "protein_g": 8,
+      "carbs_g": 26,
+      "fat_g": 16,
+      "fiber_g": 2,
+      "sugar_g": 2,
+      "sodium_mg": 860
+    },
+    "shelf_life_days": 5,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "375348",
+    "upc": "096619375345",
+    "name": "Kirkland Signature Broccoli Cheddar Soup",
+    "brand": "Kirkland Signature",
+    "category": "dairy",
+    "receipt_aliases": [
+      "KS BROC CHS SOP",
+      "KS BROCCOLI SOP"
+    ],
+    "size": "2 x 24 oz",
+    "nutrition": {
+      "serving_size": "1 cup",
+      "calories": 240,
+      "protein_g": 9,
+      "carbs_g": 14,
+      "fat_g": 17,
+      "fiber_g": 2,
+      "sugar_g": 4,
+      "sodium_mg": 780
+    },
+    "shelf_life_days": 5,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "375372",
+    "upc": "096619375376",
+    "name": "Kirkland Signature Chicken Alfredo with Penne",
+    "brand": "Kirkland Signature",
+    "category": "meat",
+    "receipt_aliases": [
+      "KS CHKN ALFREDO",
+      "KS ALFREDO PENE"
+    ],
+    "size": "3 lb",
+    "nutrition": {
+      "serving_size": "1 cup",
+      "calories": 320,
+      "protein_g": 18,
+      "carbs_g": 28,
+      "fat_g": 15,
+      "fiber_g": 1,
+      "sugar_g": 2,
+      "sodium_mg": 720
+    },
+    "shelf_life_days": 4,
+    "storage": "refrigerated",
+    "image_url": ""
+  },
+  {
+    "item_number": "592226",
+    "upc": "044600314327",
+    "name": "Ajinomoto Yakitori Chicken Fried Rice Bowl",
+    "brand": "Ajinomoto",
+    "category": "frozen",
+    "receipt_aliases": [
+      "AJINOMOTO YKTR",
+      "AJNMT FRD RICE"
+    ],
+    "size": "6 ct",
+    "nutrition": {
+      "serving_size": "1 bowl",
+      "calories": 420,
+      "protein_g": 19,
+      "carbs_g": 58,
+      "fat_g": 12,
+      "fiber_g": 2,
+      "sugar_g": 8,
+      "sodium_mg": 1030
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen",
+    "image_url": ""
+  },
+  {
+    "item_number": "592250",
+    "upc": "077890487631",
+    "name": "Saffron Road Chicken Tikka Masala",
+    "brand": "Saffron Road",
+    "category": "frozen",
+    "receipt_aliases": [
+      "SAFFRN TIKKA MS",
+      "SAFFRN RD CHKN"
+    ],
+    "size": "4 ct",
+    "nutrition": {
+      "serving_size": "1 entree (284g)",
+      "calories": 330,
+      "protein_g": 20,
+      "carbs_g": 41,
+      "fat_g": 9,
+      "fiber_g": 2,
+      "sugar_g": 5,
+      "sodium_mg": 680
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen",
+    "image_url": ""
+  },
+  {
+    "item_number": "839578",
+    "upc": "096619839588",
+    "name": "Kirkland Signature Frozen Hash Brown Patties",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS HASH BROWN",
+      "KS HSHBRN PATTY"
+    ],
+    "size": "30 ct",
+    "nutrition": {
+      "serving_size": "1 patty (63g)",
+      "calories": 120,
+      "protein_g": 1,
+      "carbs_g": 14,
+      "fat_g": 7,
+      "fiber_g": 1,
+      "sugar_g": 0,
+      "sodium_mg": 220
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen",
+    "image_url": ""
+  },
+  {
+    "item_number": "839602",
+    "upc": "096619839601",
+    "name": "Kirkland Signature Frozen French Fries",
+    "brand": "Kirkland Signature",
+    "category": "frozen",
+    "receipt_aliases": [
+      "KS FRENCH FRIES",
+      "KS FRZ FRNCH FR"
+    ],
+    "size": "5 lb",
+    "nutrition": {
+      "serving_size": "3 oz (85g)",
+      "calories": 130,
+      "protein_g": 2,
+      "carbs_g": 20,
+      "fat_g": 5,
+      "fiber_g": 2,
+      "sugar_g": 0,
+      "sodium_mg": 210
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen",
+    "image_url": ""
+  },
+  {
+    "item_number": "592274",
+    "upc": "031000133634",
+    "name": "Hot Pockets Pepperoni Pizza",
+    "brand": "Hot Pockets",
+    "category": "frozen",
+    "receipt_aliases": [
+      "HOT POCKET PEP",
+      "HOT PCKT PIZZA"
+    ],
+    "size": "12 ct",
+    "nutrition": {
+      "serving_size": "1 sandwich",
+      "calories": 290,
+      "protein_g": 11,
+      "carbs_g": 35,
+      "fat_g": 12,
+      "fiber_g": 2,
+      "sugar_g": 5,
+      "sodium_mg": 640
+    },
+    "shelf_life_days": 365,
+    "storage": "frozen",
+    "image_url": ""
+  }
+]
